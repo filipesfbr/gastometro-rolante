@@ -1,5 +1,5 @@
 {
-  "coletado_em": "2026-11-28T14:49:29-03:00",
+  "coletado_em": "2026-11-29T15:19:03-03:00",
   "fonte": {
     "portal": "https://transparencia.abase.com.br/home/apvqyIT7vjY=",
     "api": "https://apitransparencia.abase.com.br/",
@@ -1465,6 +1465,6 @@
     "codigos.json": "sha256:b15bf5991bb90948c7e213b0d8fe8e7018e6f3d699e52f66d1f0e2de82e41d9d",
     "populacao.json": "sha256:53ef5d5b7e24fbf228a861462f830b75f820a11a989cac4a858aef28a16bdd92",
     "historico-alteracoes.json": "sha256:e19f3b2ccb5c8ff593fbf5e91339fd88e0f56c6e856f97cd23e0a4d5ded486d6",
-    "site.json": "sha256:bde1ed1c689d7cef27b395415d660997ff0e88eecd5451f4b19a4ad94e307f0f"
+    "site.json": "sha256:e62f93446f611fdb94223c6c6584f3187e826294b338fc9da143f6f3625ccd5e"
   }
 }
