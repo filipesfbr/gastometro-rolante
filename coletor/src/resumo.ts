@@ -1,4 +1,5 @@
 import { somar, zero } from './agregar.ts';
+import type { ResumoEmprestimos } from './emprestimos.ts';
 import type { Agregado, Alteracao, Codigos, Dimensao, Fonte, Totais, Valores } from './tipos.ts';
 
 type Meses = (Valores | null)[];
@@ -43,6 +44,8 @@ export type Resumo = {
   folha: { fonte: string; elementos: string[] };
   validacao: { meses_ok: number; meses_total: number };
   historico: Alteracao[];
+  /** Empréstimos (FINISA, Badesul): contratos, juros e amortização por ano, saldos e RGF. */
+  emprestimos: ResumoEmprestimos;
   anos: Record<string, ResumoAno>;
 };
 

@@ -42,6 +42,9 @@ estão em [`docs/fonte-de-verdade.md`](docs/fonte-de-verdade.md) (R1–R9).
 - **Do compromisso ao pagamento:** empenhado → liquidado → pago, e quanto falta pagar.
 - **Folha de pagamento:** custo do ano (empenhado), pago, por habitante, comparação com os dois anos
   anteriores e tabela mês a mês. É a soma dos elementos de pessoal da Portaria 163/2001 (`config/folha.json`).
+- **Empréstimos:** quanto a prefeitura deve (saldo do RGF), juros pagos mês a mês, o que os juros representam
+  (por habitante, de cada R$ 100 pagos, áreas inteiras que custaram menos) e um cartão por contrato (FINISA I, II
+  e III da Caixa, Badesul): lei, dinheiro que entrou, parcelas, juros, amortização e saldo do Anexo 16.
 - **Para onde vai o dinheiro:** mapa de blocos por área (função), secretaria, tipo de gasto (elemento) e
   recurso vinculado, com o mês a mês de cada um. Secretaria e recurso não se comparam com o ano anterior,
   porque os nomes mudam.
@@ -76,7 +79,7 @@ flowchart LR
 | Pasta | O quê |
 |---|---|
 | `coletor/` | coleta, validação, agregação, diff e o resumo que o site lê (`site.json`) |
-| `config/` | `fonte.json` (endereço, token e entidade do portal), `folha.json` (elementos de pessoal que formam a folha, R6) e `populacao-ibge.json` (última estimativa do IBGE, usada quando a API do IBGE não responde) |
+| `config/` | `fonte.json` (endereço, token e entidade do portal), `folha.json` (elementos de pessoal que formam a folha, R6), `populacao-ibge.json` (última estimativa do IBGE, usada quando a API do IBGE não responde) e `emprestimos.json` (contratos de empréstimo, saldos do Anexo 16 e números do RGF, copiados à mão do portal) |
 | `site/` | a página (única, navegação por âncoras), em Vite + React |
 | `data/` | **não fica na `main`**: é a branch `data`, gerada pelo coletor |
 | `docs/` | regras da fonte de verdade, o plano do projeto e o pacote de marca (`docs/brand/`) |

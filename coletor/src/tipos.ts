@@ -29,6 +29,8 @@ export type Valores = { e: number; l: number; p: number };
  */
 export type Linha = {
   data: string;
+  /** Número do empenho no ano: só para cruzar o tipo 2 com o tipo 6 da dívida, em memória. */
+  empenho?: number;
   valorEmpenhado: number;
   valorLiquidado: number;
   valorPago: number;

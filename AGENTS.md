@@ -10,7 +10,9 @@ que é o modelo de estrutura. Visão geral, comandos e dados: `README.md`. Plano
   (R1). Coleta só é publicada se, para cada mês e cada tipo, empenhado, liquidado e pago baterem ao
   centavo com o totalizador do portal (R2). Nenhum dado de credor ou do empenho individual é gravado
   (`nome`, `credor`, `fornecedor`, `descricaoLinha`…): a agregação é em memória (R8), e há teste e passo
-  no `coleta.yml` para isso.
+  no `coleta.yml` para isso. Única exceção (Filipe, 28/11/2026): nos empenhos do programa 905 (dívida), o
+  histórico é lido em memória para achar o contrato de empréstimo; só o id do contrato de
+  `config/emprestimos.json` e a parcela são gravados. Plano: `docs/plano-emprestimos.md`.
 - Valores sempre em **centavos inteiros**; reais só na hora de formatar (`site/src/lib/format.ts`).
 - O mês é o **mês do empenho**; pago e liquidado de meses passados crescem todo dia. Saldo a pagar é
   sempre `empenhado − pago`, nunca o campo `valorAPagar` (vem `0.0` em alguns tipos).

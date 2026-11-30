@@ -569,6 +569,7 @@ mv $P/icon-180.png $P/apple-touch-icon.png
 - **Pago no mês, no sentido de caixa** (D4): investigar `OrdemCronologicaPagamentosService.js` e
   `Usuario/Despesas/BuscaPagamentosTodasDespesasPorCodigo`.
 - **Subfunção** (tipo 8): voltar a testar. Se o portal corrigir, dá o nível "ensino fundamental", "atenção básica"…
+- **Empréstimos** (FINISA I, II e III da Caixa): plano em `docs/plano-emprestimos.md` (28/11/2026).
 - **Arrecadou × gastou** com o Impostômetro.
 - **SICONFI** (RREO, despesa por função) como conferência externa (R9).
 - Outras consultas do portal para sites futuros: obras públicas (situação, paralisações, mapa), licitações,

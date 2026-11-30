@@ -1,0 +1,67 @@
+{
+  "fonte": "Portal da Transparência de Rolante: Despesas (programa 905, serviço da dívida), Receitas (operações de crédito), Leis e Prestação de Contas. Conferido em 28/11/2026.",
+  "programa": "905",
+  "inicio": 2020,
+  "contratos": [
+    {
+      "id": "finisa-3",
+      "titulo": "FINISA III",
+      "banco": "Caixa Econômica Federal",
+      "contrato": "0634.256-14/2024",
+      "lei": "5006/2024",
+      "lei_ementa": "Autoriza o Poder Executivo a contratar operação de crédito com a Caixa Econômica Federal com a garantia da União e dá outras providências.",
+      "parcelas": 120,
+      "padrao": "FINISA\\s*III|0634\\.256"
+    },
+    {
+      "id": "finisa-2",
+      "titulo": "FINISA II",
+      "banco": "Caixa Econômica Federal",
+      "contrato": "0611.584-00/2023",
+      "lei": "4802/2022, alterada pela 4844/2023",
+      "lei_ementa": "Autoriza o Poder Executivo a contratar operação de crédito com a instituição financeira.",
+      "parcelas": 96,
+      "padrao": "FINISA\\s*II\\b|0611\\.584"
+    },
+    {
+      "id": "finisa-1",
+      "titulo": "FINISA I",
+      "banco": "Caixa Econômica Federal",
+      "contrato": "0599.574-15",
+      "lei": "4602/2021",
+      "lei_ementa": "Autoriza o Poder Executivo a contratar operação de crédito com a Caixa Econômica Federal e dá outras providências.",
+      "parcelas": 96,
+      "padrao": "FINISA|0599\\.574"
+    },
+    {
+      "id": "badesul",
+      "titulo": "Badesul Infraestrutura",
+      "banco": "Badesul Desenvolvimento S.A. - Agência de Fomento/RS",
+      "contrato": null,
+      "lei": "4108/2017",
+      "lei_ementa": "Autoriza o Poder Executivo a contratar operações de crédito com o Badesul Desenvolvimento S.A. - Agência de Fomento/RS para realização de obras de infraestrutura urbana.",
+      "parcelas": 60,
+      "padrao": "BADESUL"
+    }
+  ],
+  "saldos": [
+    {
+      "referencia": "2025-12-31",
+      "documento": "Anexo 16 - Demonstrativo da Dívida Fundada Interna 2025",
+      "ged": "5efdf371-4b96-45e0-ba99-11e58d543a5c",
+      "por_contrato": { "finisa-1": 1626151501, "finisa-2": 800000000, "finisa-3": 300000000, "badesul": 0 }
+    }
+  ],
+  "rgf": [
+    {
+      "referencia": "2026-06-30",
+      "documento": "RGF Anexo II - Demonstrativo da DCL - 1º semestre de 2026",
+      "ged": "f08c9f10-af7c-4608-aa46-dc4dbf2133ef",
+      "emprestimos": 2545784941,
+      "dc": 2879037961,
+      "dcl": 1201292238,
+      "rcl_ajustada": 12270175516,
+      "limite_dc": 14724210619
+    }
+  ]
+}
