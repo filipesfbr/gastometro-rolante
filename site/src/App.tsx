@@ -2,6 +2,7 @@ import { useEffect, useState } from 'react';
 import type { Resumo } from '../../coletor/src/resumo.ts';
 import { formatDateTime } from './lib/format.ts';
 import { Destino } from './components/Destino.tsx';
+import { Emprestimos } from './components/Emprestimos.tsx';
 import { Folha } from './components/Folha.tsx';
 import { DeOndeVem, MesAMes } from './components/Secoes.tsx';
 import { Caminho, Hero } from './components/Topo.tsx';
@@ -20,6 +21,7 @@ function Cabecalho() {
       </span>
       <nav className="nav" aria-label="Seções da página">
         <a href="#folha">Folha</a>
+        <a href="#emprestimos">Empréstimos</a>
         <a href="#destino">Para onde vai</a>
         <a href="#mes-a-mes">Mês a mês</a>
         <a href="#de-onde-vem">De onde vêm os números</a>
@@ -104,6 +106,7 @@ export function App() {
               <Hero />
               <Caminho />
               <Folha />
+              <Emprestimos />
               <Destino />
               <MesAMes />
               <DeOndeVem />

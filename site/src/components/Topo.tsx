@@ -22,9 +22,9 @@ function useContagem(alvo: number) {
 }
 
 /** Estimativa do IBGE do próprio ano ou, se ainda não saiu, a mais recente antes dele. */
-export function usePopulacao() {
+export function usePopulacao(alvo?: number) {
   const { dados, ano } = useDados();
-  const anoPop = Object.keys(dados.populacao).map(Number).filter((a) => a <= ano).sort().at(-1);
+  const anoPop = Object.keys(dados.populacao).map(Number).filter((a) => a <= (alvo ?? ano)).sort().at(-1);
   return anoPop ? { ano: anoPop, pop: dados.populacao[anoPop]! } : null;
 }
 

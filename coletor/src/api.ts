@@ -1,3 +1,4 @@
+import type { LinhaReceita } from './emprestimos.ts';
 import type { Codigos, Fonte, Linha, Valores } from './tipos.ts';
 
 type Opcoes = {
@@ -16,8 +17,10 @@ export const centavos = (v: number | string): number => Math.round(Number(v) * 1
 const dormir = (ms: number) => new Promise<void>((r) => setTimeout(r, ms));
 
 // Sem estes filtros, os tipos 5 (órgão) e 7 (vínculo) voltam com a área vazia.
+// O tipo 6 (programa) só é usado filtrado pelo programa 905, serviço da dívida (testado em 28/11/2026).
 const FILTROS_EXTRAS: Partial<Record<number, Record<string, string>>> = {
   5: { orgao: '0', dinamic: '0' },
+  6: { programa: '905', dinamic: '905' },
   7: { vinculo: '0', dinamic: '0' },
 };
 
@@ -98,12 +101,12 @@ export function criarApi(fonte: Fonte, op: Opcoes = {}) {
      * Empenhos de um mês. O portal limita a resposta a 500 linhas (mesmo com `length=20000`),
      * então pagina por `start`; duplicata ou salto de página é pego pelo totalizador (R2).
      */
-    async listarDespesas(ano: number, mes: number, tipo: number): Promise<Linha[]> {
+    async listarDespesas<L = Linha>(ano: number, mes: number, tipo: number): Promise<L[]> {
       for (let tentativa = 1; ; tentativa++) {
-        const linhas: Linha[] = [];
+        const linhas: L[] = [];
         let total: number;
         do {
-          const r = await chamar<Linha[] | null>(
+          const r = await chamar<L[] | null>(
             'Usuario/Despesas/Listar',
             { token: fonte.token, jsonfiltros: filtros(tipo, ano, mes), draw: 1, start: linhas.length, length: 20000 },
             'POST',
@@ -117,6 +120,26 @@ export function criarApi(fonte: Fonte, op: Opcoes = {}) {
         // O portal às vezes responde 200 com só parte das linhas: pedir de novo.
         if (tentativa >= TENTATIVAS) {
           throw new Error(`Listar ${ano}/${mes} tipo ${tipo}: vieram ${linhas.length} de ${total} linhas`);
+        }
+        await esperar(5000 * tentativa);
+      }
+    },
+
+    /**
+     * Receitas de um mês, em uma chamada só (no Impostômetro, paginar repetiu e pulou linhas).
+     * POST com form-urlencoded: GET dá 405. O código da receita vem no campo `receita`.
+     */
+    async listarReceitas(ano: number, mes: number): Promise<LinhaReceita[]> {
+      for (let tentativa = 1; ; tentativa++) {
+        const r = await chamar<LinhaReceita[] | null>(
+          'Usuario/Receitas/ListarReceitas',
+          { token: fonte.token, draw: 1, start: 0, length: 20000, Ano: ano, entidade: fonte.entidade, Mes: mes },
+          'POST',
+        );
+        const linhas = r.data ?? [];
+        if (linhas.length === (r.recordsTotal ?? 0)) return linhas;
+        if (tentativa >= TENTATIVAS) {
+          throw new Error(`ListarReceitas ${ano}/${mes}: vieram ${linhas.length} de ${r.recordsTotal} linhas`);
         }
         await esperar(5000 * tentativa);
       }

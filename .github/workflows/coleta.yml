@@ -72,6 +72,10 @@ jobs:
         run: |
           jq -e 'all(.[]; keys == ["a","d","e","l","p"])' data/despesas/*.json >/dev/null \
             || { echo "::error::chave inesperada em data/despesas (possível dado de credor)"; exit 1; }
+          # Empréstimos (exceção na R8 de 28/11/2026): só o id do contrato (`c`), vindo de config/emprestimos.json.
+          jq -e 'all(.[]; keys == ["c","d","e","l","n","p","t"])' data/emprestimos/[0-9]*.json >/dev/null \
+            && jq -e 'all(.[]; keys == ["c","d","t","v"])' data/emprestimos/receitas.json >/dev/null \
+            || { echo "::error::chave inesperada em data/emprestimos"; exit 1; }
           if grep -rlE '"(nome|credor|fornecedor|descricaoLinha)"' data --exclude-dir=.git; then
             echo "::error::dado de credor encontrado nos dados"
             exit 1

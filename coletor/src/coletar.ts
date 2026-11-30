@@ -5,6 +5,15 @@ import { anosCompletos } from './anos.ts';
 import { agregar, iguais, ordenar, somar, zero } from './agregar.ts';
 import { criarApi } from './api.ts';
 import { diff } from './diff.ts';
+import {
+  classificarDivida,
+  classificarReceitas,
+  resumirEmprestimos,
+  type ConfigEmprestimos,
+  type Lancamento,
+  type LinhaDivida,
+  type Receita,
+} from './emprestimos.ts';
 import { populacao } from './ibge.ts';
 import { resumirAno, type EntradaAno, type Resumo } from './resumo.ts';
 import {
@@ -14,6 +23,7 @@ import {
   type Codigos,
   type Dimensao,
   type Fonte,
+  type Linha,
   type Populacao,
   type Totais,
   type Validacao,
@@ -35,7 +45,7 @@ function gravar(relativo: string, conteudo: string) {
 }
 const json = (x: unknown) => `${JSON.stringify(x, null, 2)}\n`;
 // Uma linha por (data, área): o diff do git mostra exatamente o que mudou.
-const jsonLinhas = (a: Agregado[]) => `[\n${a.map((x) => JSON.stringify(x)).join(',\n')}\n]\n`;
+const jsonLinhas = (a: object[]) => `[\n${a.map((x) => JSON.stringify(x)).join(',\n')}\n]\n`;
 
 function csv(agregados: Agregado[]) {
   const reais = (v: number) => (v / 100).toFixed(2).replace('.', ',');
@@ -55,6 +65,7 @@ const arquivo = (ano: number, d: Dimensao, ext: 'json' | 'csv') => `despesas/${a
 async function main() {
   const fonte = lerJson<Fonte>('config/fonte.json');
   const folha = lerJson<{ fonte: string; elementos: string[] }>('config/folha.json');
+  const emprestimos = lerJson<ConfigEmprestimos>('config/emprestimos.json');
   const { hoje, coletadoEm } = agoraBRT();
   const anoAtual = Number(hoje.slice(0, 4));
   const mesAtual = Number(hoje.slice(5, 7));
@@ -68,18 +79,30 @@ async function main() {
   const novos: Record<number, EntradaAno> = {};
   const validacao: Record<string, Record<string, Record<string, Validacao>>> = {};
   const erros: string[] = [];
+  const lancamentos: Record<number, Lancamento[]> = {};
+
+  // Empréstimos: empenhos do programa da dívida (tipo 6), com o elemento do mesmo empenho no tipo 2.
+  async function dividaMes(ano: number, mes: number, tipo2: Linha[]) {
+    const divida = await api.listarDespesas<LinhaDivida>(ano, mes, 6);
+    const r = classificarDivida(divida, tipo2, emprestimos.contratos);
+    erros.push(...r.erros.map((e) => `${ano}/${mes} dívida: ${e}`));
+    (lancamentos[ano] ??= []).push(...r.lancamentos);
+    return divida.length;
+  }
 
   for (const ano of anos) {
     const meses = ano === anoAtual ? mesAtual : 12;
     const agregados = Object.fromEntries(NOMES.map((d) => [d, [] as Agregado[]])) as Record<Dimensao, Agregado[]>;
     const porMes: Totais['por_mes'] = {};
     validacao[ano] = {};
+    if (ano >= emprestimos.inicio) lancamentos[ano] = [];
 
     for (let mes = 1; mes <= meses; mes++) {
       const totalizador = await api.totalizador(ano, mes);
       porMes[mes] = totalizador;
       const conferencia: Record<string, Validacao> = (validacao[ano][mes] = {});
       const status: string[] = [];
+      let tipo2: Linha[] = [];
 
       // Cada tipo devolve os mesmos empenhos, com outro campo de área preenchido: cada um é conferido (R2).
       for (const d of dimensoes(ano)) {
@@ -94,7 +117,9 @@ async function main() {
           erros.push(`${ano}/${mes} tipo ${tipo}: ${(erro as Error).message}`);
         }
         status.push(`${d} ${linhas.length}${v.ok ? '' : ' NÃO CONFERE'}`);
+        if (d === 'elemento') tipo2 = linhas;
       }
+      if (ano >= emprestimos.inicio) status.push(`dívida ${await dividaMes(ano, mes, tipo2)}`);
       console.log(`${ano}/${String(mes).padStart(2, '0')}: ${status.join(' · ')}`);
     }
 
@@ -106,6 +131,38 @@ async function main() {
     for (const d of NOMES) ordenar(agregados[d]);
     novos[ano] = { agregados, totais: { ...totalAno, por_mes: porMes } };
   }
+
+  // Anos antes da janela: a dívida é coletada uma vez (com o tipo 2 conferido pelo R2) e depois só relida.
+  for (let ano = emprestimos.inicio; ano < Math.min(...anos); ano++) {
+    const salvo = lerJson<Lancamento[] | null>(join(DATA, `emprestimos/${ano}.json`), null);
+    if (salvo) {
+      lancamentos[ano] = salvo;
+      continue;
+    }
+    lancamentos[ano] = [];
+    for (let mes = 1; mes <= 12; mes++) {
+      const tipo2 = await api.listarDespesas(ano, mes, 2);
+      const v = validarMes(tipo2, await api.totalizador(ano, mes));
+      if (!v.ok) erros.push(`${ano}/${mes} tipo 2: soma ${JSON.stringify(v.soma)} ≠ totalizador ${JSON.stringify(v.totalizador)}`);
+      console.log(`${ano}/${String(mes).padStart(2, '0')}: elemento ${tipo2.length} · dívida ${await dividaMes(ano, mes, tipo2)} (carga histórica)`);
+    }
+  }
+
+  // Receitas de empréstimo: tudo desde o início na primeira vez; depois, só o ano corrente.
+  // shortcut: lançamento atrasado no ano anterior não entra; se acontecer, apagar data/emprestimos/receitas.json.
+  const receitasSalvas = lerJson<Receita[] | null>(join(DATA, 'emprestimos/receitas.json'), null);
+  const anosReceita = receitasSalvas
+    ? [anoAtual]
+    : Array.from({ length: anoAtual - emprestimos.inicio + 1 }, (_, i) => emprestimos.inicio + i);
+  const receitas = (receitasSalvas ?? []).filter((r) => !anosReceita.includes(Number(r.d.slice(0, 4))));
+  for (const ano of anosReceita) {
+    for (let mes = 1; mes <= (ano === anoAtual ? mesAtual : 12); mes++) {
+      const r = classificarReceitas(await api.listarReceitas(ano, mes), emprestimos.contratos);
+      receitas.push(...r.receitas);
+      for (const a of r.avisos) console.warn(`${ano}/${mes} receita: ${a}`);
+    }
+  }
+  receitas.sort((x, y) => (x.d < y.d ? -1 : x.d > y.d ? 1 : 0));
 
   // R2: se algum mês ou tipo não fechar, nada é gravado e o site fica no último snapshot.
   if (erros.length) {
@@ -155,6 +212,8 @@ async function main() {
     gravar(`totais/${ano}.json`, json(novos[ano]!.totais));
   }
   gravar('codigos.json', json(codigos));
+  for (const [ano, ls] of Object.entries(lancamentos)) gravar(`emprestimos/${ano}.json`, jsonLinhas(ls));
+  gravar('emprestimos/receitas.json', jsonLinhas(receitas));
   gravar('populacao.json', json(pop));
   gravar('historico-alteracoes.json', json(historico));
 
@@ -203,6 +262,7 @@ async function main() {
       meses_total: conferidos.length,
     },
     historico,
+    emprestimos: resumirEmprestimos(emprestimos, lancamentos, receitas, hoje),
     anos: Object.fromEntries(
       todosAnos.map((ano) => [
         ano,
