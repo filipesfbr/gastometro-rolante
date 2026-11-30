@@ -1,5 +1,5 @@
 data;area;empenhado_reais;liquidado_reais;pago_reais
-2026-01-05;"Outros Recursos não Vinculados";847061,33;809192,13;807953,27
+2026-01-05;"Outros Recursos não Vinculados";847061,33;809278,11;808039,25
 2026-01-05;"Recursos da Contribuição de Intervenção no Domínio Econômico - CIDE";400,00;201,34;201,34
 2026-01-05;"Recursos não Vinculados de Impostos";409687,59;392896,70;392896,70
 2026-01-05;"Transf prov do Gov Fed dest ao venc dos agentes comunit de saúde e dos agentes de combate à endemia";912,64;912,64;912,64
@@ -38,7 +38,7 @@ data;area;empenhado_reais;liquidado_reais;pago_reais
 2026-01-14;"Recursos não Vinculados de Impostos";5632,39;5632,39;5632,39
 2026-01-14;"Transf. Fundo a Fundo de Rec. do SUS do Gov. Fed. - Bloco de Manutenção das Ações e Serviços Público";64300,00;50220,00;50220,00
 2026-01-14;"Transferências do FUNDEB - Impostos e Transferências de Impostos";45590,88;45590,88;45590,88
-2026-01-15;"Outros Recursos não Vinculados";1131761,19;1088766,96;1085028,06
+2026-01-15;"Outros Recursos não Vinculados";1131761,19;1091821,54;1085028,06
 2026-01-15;"Recursos Vinculados ao Trânsito";1570,00;1570,00;1570,00
 2026-01-15;"Recursos da Contribuição para o Custeio do Serviço de Iluminação Pública - COSIP";1050000,00;971448,14;971448,14
 2026-01-15;"Recursos não Vinculados de Impostos";95900,05;95900,05;95900,05
@@ -170,7 +170,7 @@ data;area;empenhado_reais;liquidado_reais;pago_reais
 2026-02-20;"Transferências do FUNDEB - Complementação da União - VAAR";329216,16;314833,92;314833,92
 2026-02-20;"Transferências do FUNDEB - Impostos e Transferências de Impostos";13897,12;13897,12;13897,12
 2026-02-23;"Outros Recursos não Vinculados";85918,16;85773,16;85773,16
-2026-02-23;"Recursos não Vinculados de Impostos";113994,59;111694,59;109494,59
+2026-02-23;"Recursos não Vinculados de Impostos";113994,59;111694,59;111694,59
 2026-02-23;"Transferências do Estado referentes a Convênios e Instrumentos Congêneres vinculados à Educação";38740,00;38740,00;38740,00
 2026-02-23;"Transferências do FUNDEB - Impostos e Transferências de Impostos";70781,75;70781,75;70781,75
 2026-02-24;"Outros Recursos não Vinculados";189024,87;175573,12;175573,12
@@ -364,7 +364,7 @@ data;area;empenhado_reais;liquidado_reais;pago_reais
 2026-04-16;"Recursos não Vinculados de Impostos";1750,45;1750,45;1750,45
 2026-04-17;"Outros Recursos não Vinculados";29290,71;29290,67;29290,67
 2026-04-17;"Recursos não Vinculados de Impostos";27325,00;27325,00;27325,00
-2026-04-17;"Transf. Fundo a Fundo de Rec. do SUS do Gov. Fed. - Bloco de Manutenção das Ações e Serviços Público";4726,40;4581,40;4581,40
+2026-04-17;"Transf. Fundo a Fundo de Rec. do SUS do Gov. Fed. - Bloco de Manutenção das Ações e Serviços Público";4726,40;4726,40;4581,40
 2026-04-17;"Transferência de Recursos do Fundo Nacional de Assistência Social - FNAS";5987,80;5987,80;5987,80
 2026-04-17;"Transferência do Salário-Educação";5189,96;5189,96;5189,96
 2026-04-17;"Transferências Fundo a Fundo de Recursos do SUS provenientes do Governo Estadual";14044,77;2800,77;2800,77
@@ -452,9 +452,9 @@ data;area;empenhado_reais;liquidado_reais;pago_reais
 2026-05-13;"Transf. Fundo a Fundo de Rec. do SUS do Gov. Fed. - Bloco de Manutenção das Ações e Serviços Público";3303,51;3303,51;3303,51
 2026-05-13;"Transferências Fundo a Fundo de Recursos do SUS provenientes do Governo Estadual";9650,38;9650,37;9650,37
 2026-05-13;"Transferências do FUNDEB - Impostos e Transferências de Impostos";2076,62;2076,62;2076,62
-2026-05-14;"Outras Transferências de Convênios ou Instrumentos Congêneres da União";465801,52;0,00;0,00
+2026-05-14;"Outras Transferências de Convênios ou Instrumentos Congêneres da União";465801,52;22865,59;0,00
 2026-05-14;"Outras Transferências de Convênios ou Instrumentos Congêneres dos Estados";22951,63;22951,63;22951,63
-2026-05-14;"Outros Recursos não Vinculados";159464,51;71481,09;71481,09
+2026-05-14;"Outros Recursos não Vinculados";159464,51;110674,13;71481,09
 2026-05-14;"Recursos de Alienação de Bens/Ativos - Administração Direta";3050,00;3050,00;3050,00
 2026-05-14;"Recursos não Vinculados de Impostos";32620,01;32620,01;32620,01
 2026-05-14;"Transf prov do Gov Fed dest ao venc dos agentes comunit de saúde e dos agentes de combate à endemia";2766,96;2766,96;2766,96
@@ -484,7 +484,7 @@ data;area;empenhado_reais;liquidado_reais;pago_reais
 2026-05-20;"Transferências do FUNDEB - Complementação da União - VAAR";1094,80;1094,80;1094,80
 2026-05-20;"Transferências do FUNDEB - Impostos e Transferências de Impostos";2926,59;2926,59;2926,59
 2026-05-21;"Outros Recursos não Vinculados";17861,41;17861,41;17861,41
-2026-05-21;"Recursos não Vinculados de Impostos";1316800,00;1309800,00;1308050,00
+2026-05-21;"Recursos não Vinculados de Impostos";1316800,00;1309800,00;1309800,00
 2026-05-21;"Transferência de Recursos do Fundo Nacional de Assistência Social - FNAS";1179,00;1179,00;1179,00
 2026-05-22;"Outros Recursos não Vinculados";15578,47;15578,47;15578,47
 2026-05-22;"Recursos não Vinculados de Impostos";7340,48;7340,48;7340,48
@@ -563,7 +563,7 @@ data;area;empenhado_reais;liquidado_reais;pago_reais
 2026-06-12;"Transferências do FUNDEB - Impostos e Transferências de Impostos";48957,64;48957,64;48957,64
 2026-06-15;"Outros Recursos não Vinculados";35764,36;24521,20;24521,20
 2026-06-15;"Recursos não Vinculados de Impostos";36795,60;36795,60;36795,60
-2026-06-15;"Transf. Fundo a Fundo de Rec. do SUS do Gov. Fed. - Bloco de Manutenção das Ações e Serviços Público";25751,27;25700,27;25635,27
+2026-06-15;"Transf. Fundo a Fundo de Rec. do SUS do Gov. Fed. - Bloco de Manutenção das Ações e Serviços Público";25700,27;25700,27;25635,27
 2026-06-16;"Outros Recursos não Vinculados";37299,35;37299,35;37299,35
 2026-06-16;"Recursos de Alienação de Bens/Ativos - Administração Direta";950,00;950,00;950,00
 2026-06-16;"Recursos não Vinculados de Impostos";17416,75;17416,75;17416,75
@@ -583,7 +583,7 @@ data;area;empenhado_reais;liquidado_reais;pago_reais
 2026-06-18;"Transferências do FUNDEB - Impostos e Transferências de Impostos";5113,68;5113,68;5113,68
 2026-06-19;"Outros Recursos não Vinculados";68732,22;68732,22;68732,22
 2026-06-19;"Recursos não Vinculados de Impostos";34125,00;32910,17;32910,17
-2026-06-19;"Transf. Fundo a Fundo de Rec. do SUS do Gov. Fed. - Bloco de Manutenção das Ações e Serviços Público";19164,02;14903,22;14903,22
+2026-06-19;"Transf. Fundo a Fundo de Rec. do SUS do Gov. Fed. - Bloco de Manutenção das Ações e Serviços Público";19164,02;15990,02;14903,22
 2026-06-19;"Transferências Fundo a Fundo de Recursos do SUS provenientes do Governo Estadual";13419,45;13419,45;13419,45
 2026-06-22;"Outros Recursos não Vinculados";84379,62;71249,35;67956,35
 2026-06-22;"Recursos não Vinculados de Impostos";2258,40;2258,40;2258,40
@@ -645,7 +645,7 @@ data;area;empenhado_reais;liquidado_reais;pago_reais
 2026-07-08;"Outros Recursos não Vinculados";11391,91;10542,84;10542,84
 2026-07-08;"Recursos não Vinculados de Impostos";14589,00;14589,00;14589,00
 2026-07-08;"Transferências do FUNDEB - Impostos e Transferências de Impostos";6825,71;6825,71;6825,71
-2026-07-09;"Outros Recursos não Vinculados";45288,89;40027,87;40027,87
+2026-07-09;"Outros Recursos não Vinculados";45288,89;40252,27;40252,27
 2026-07-09;"Recursos Vinculados ao Trânsito";0,00;0,00;0,00
 2026-07-09;"Recursos não Vinculados de Impostos";17656,80;14905,83;12154,86
 2026-07-09;"Transf. Fundo a Fundo de Rec. do SUS do Gov. Fed. - Bloco de Manutenção das Ações e Serviços Público";8889,27;7944,27;7944,27
@@ -670,7 +670,7 @@ data;area;empenhado_reais;liquidado_reais;pago_reais
 2026-07-14;"Transferências do Estado referentes a Convênios e Instrumentos Congêneres vinculados à Saúde";590,00;590,00;590,00
 2026-07-15;"Outros Recursos não Vinculados";28965,18;21465,18;21465,18
 2026-07-15;"Recursos da Contribuição para o Custeio do Serviço de Iluminação Pública - COSIP";5154,00;5154,00;5154,00
-2026-07-15;"Recursos não Vinculados de Impostos";151912,80;105657,80;59402,80
+2026-07-15;"Recursos não Vinculados de Impostos";151912,80;105657,80;105657,80
 2026-07-15;"Transferências do FUNDEB - Impostos e Transferências de Impostos";128530,00;128530,00;128530,00
 2026-07-16;"Outros Recursos não Vinculados";16237,37;16237,37;16237,37
 2026-07-16;"Recursos não Vinculados de Impostos";127608,31;127608,31;126851,10
@@ -725,7 +725,7 @@ data;area;empenhado_reais;liquidado_reais;pago_reais
 2026-07-31;"Transferências Fundo a Fundo de Recursos do SUS provenientes do Governo Estadual";12024,30;12024,30;12024,30
 2026-07-31;"Transferências do FUNDEB - Complementação da União - ETI";2336,13;2336,13;2336,13
 2026-07-31;"Transferências do FUNDEB - Impostos e Transferências de Impostos";2269446,97;2269446,97;2269446,97
-2026-08-03;"Outros Recursos não Vinculados";72584,15;46984,15;46984,15
+2026-08-03;"Outros Recursos não Vinculados";72584,15;53384,15;46984,15
 2026-08-03;"Recursos não Vinculados de Impostos";3219,67;3219,67;3219,67
 2026-08-03;"Transf prov do Gov Fed dest ao venc dos agentes comunit de saúde e dos agentes de combate à endemia";1268,43;1268,43;1268,43
 2026-08-03;"Transf. Fundo a Fundo de Rec. do SUS do Gov. Fed. - Bloco de Manutenção das Ações e Serviços Público";204130,55;144539,05;144539,05
@@ -740,12 +740,12 @@ data;area;empenhado_reais;liquidado_reais;pago_reais
 2026-08-05;"Recursos não Vinculados de Impostos";65924,17;65924,17;65924,17
 2026-08-05;"Transf. Fundo a Fundo de Rec. do SUS do Gov. Fed. - Bloco de Manutenção das Ações e Serviços Público";2877,00;2868,56;2868,56
 2026-08-05;"Transferência do Salário-Educação";2300,00;2300,00;2300,00
-2026-08-06;"Outros Recursos não Vinculados";42286,00;42019,00;41538,40
+2026-08-06;"Outros Recursos não Vinculados";42286,00;42108,00;41538,40
 2026-08-06;"Recursos da Contribuição para o Custeio do Serviço de Iluminação Pública - COSIP";49401,82;49401,82;49401,82
 2026-08-06;"Recursos não Vinculados de Impostos";624033,59;623921,48;623921,48
 2026-08-06;"Transferência de Recursos do Fundo Nacional de Assistência Social - FNAS";559,00;559,00;559,00
 2026-08-06;"Transferências do FUNDEB - Impostos e Transferências de Impostos";26549,39;26549,39;26549,39
-2026-08-07;"Outros Recursos não Vinculados";90113,00;88898,08;88547,16
+2026-08-07;"Outros Recursos não Vinculados";90113,00;88898,08;88898,08
 2026-08-07;"Recursos da Contribuição para o Custeio do Serviço de Iluminação Pública - COSIP";3270,00;3270,00;3270,00
 2026-08-07;"Recursos não Vinculados de Impostos";59,07;59,07;59,07
 2026-08-07;"Transferências Fundo a Fundo de Recursos do SUS provenientes do Governo Estadual";776,86;776,86;776,86
@@ -759,7 +759,7 @@ data;area;empenhado_reais;liquidado_reais;pago_reais
 2026-08-12;"Outros Recursos não Vinculados";10871,00;10871,00;10871,00
 2026-08-12;"Recursos não Vinculados de Impostos";24809,84;24809,84;24809,84
 2026-08-12;"Transf. Fundo a Fundo de Rec. do SUS do Gov. Fed. - Bloco de Manutenção das Ações e Serviços Público";3619,00;3619,00;3619,00
-2026-08-12;"Transferências Fundo a Fundo de Recursos do SUS provenientes do Governo Estadual";12000,00;9023,70;9023,70
+2026-08-12;"Transferências Fundo a Fundo de Recursos do SUS provenientes do Governo Estadual";12000,00;9967,04;9967,04
 2026-08-13;"Outros Recursos não Vinculados";16727,70;16727,70;16727,70
 2026-08-13;"Recursos não Vinculados de Impostos";8527,98;8527,98;8527,98
 2026-08-13;"Transf. Fundo a Fundo de Rec. do SUS do Gov. Fed. - Bloco de Manutenção das Ações e Serviços Público";5438,53;5438,53;5438,53
@@ -770,7 +770,7 @@ data;area;empenhado_reais;liquidado_reais;pago_reais
 2026-08-14;"Outros Recursos não Vinculados";17119,45;17119,45;17119,45
 2026-08-14;"Recursos não Vinculados de Impostos";1439,90;1439,90;1439,90
 2026-08-14;"Transferências Fundo a Fundo de Recursos do SUS provenientes do Governo Estadual";5347,50;5347,50;5347,50
-2026-08-17;"Outros Recursos não Vinculados";63150,09;54562,97;54562,97
+2026-08-17;"Outros Recursos não Vinculados";63150,09;54590,97;54562,97
 2026-08-17;"Recursos não Vinculados de Impostos";34478,24;19004,04;19004,04
 2026-08-17;"Transf. Fundo a Fundo de Rec. do SUS do Gov. Fed. - Bloco de Manutenção das Ações e Serviços Público";5253,99;4783,99;4783,99
 2026-08-17;"Transferências Fundo a Fundo de Recursos do SUS provenientes do Governo Estadual";44237,78;28364,95;28364,95
@@ -807,8 +807,8 @@ data;area;empenhado_reais;liquidado_reais;pago_reais
 2026-08-26;"Transferência do Salário-Educação";6350,00;4810,00;4810,00
 2026-08-26;"Transferências do FUNDEB - Impostos e Transferências de Impostos";20894,94;20894,94;20894,94
 2026-08-27;"Outras Transferências de Recursos do FNDE";2023,30;2023,30;2023,30
-2026-08-27;"Outros Recursos não Vinculados";422306,04;120689,30;115689,30
-2026-08-27;"Recursos não Vinculados de Impostos";14007,00;12998,44;12998,44
+2026-08-27;"Outros Recursos não Vinculados";422306,04;139063,65;115689,30
+2026-08-27;"Recursos não Vinculados de Impostos";14007,00;13037,44;12998,44
 2026-08-27;"Transferência do Salário-Educação";27480,01;14357,64;14357,64
 2026-08-27;"Transferências da União Referentes às participações na exploração de Petróleo e Gás Natural destinad";698,40;698,40;698,40
 2026-08-27;"Transferências do FUNDEB - Impostos e Transferências de Impostos";5082,97;5082,97;5082,97
@@ -852,7 +852,7 @@ data;area;empenhado_reais;liquidado_reais;pago_reais
 2026-09-08;"Outros Recursos não Vinculados";64192,34;61742,34;61742,34
 2026-09-08;"Recursos não Vinculados de Impostos";35803,04;35803,04;35803,04
 2026-09-08;"Transferências do FUNDEB - Impostos e Transferências de Impostos";7462,42;7462,42;7462,42
-2026-09-09;"Outros Recursos não Vinculados";316165,45;213415,23;213415,23
+2026-09-09;"Outros Recursos não Vinculados";316165,45;251307,64;213415,23
 2026-09-09;"Recursos não Vinculados de Impostos";15121,30;10965,35;10965,35
 2026-09-09;"Transferência do Salário-Educação";178673,58;108432,47;108432,47
 2026-09-09;"Transferências de Recursos do FNDE referentes ao Programa Nacional de Alimentação Escolar (PNAE)";331417,52;316875,84;316875,84
@@ -860,7 +860,7 @@ data;area;empenhado_reais;liquidado_reais;pago_reais
 2026-09-09;"Transferências do FUNDEB - Impostos e Transferências de Impostos";6284,18;6284,18;6284,18
 2026-09-10;"Outros Recursos não Vinculados";62071,19;62071,19;62071,19
 2026-09-10;"Recursos não Vinculados de Impostos";1831984,63;1221640,83;1221640,83
-2026-09-10;"Transferências de Recursos do FNDE referentes ao Programa Nacional de Alimentação Escolar (PNAE)";36640,44;26277,72;26277,72
+2026-09-10;"Transferências de Recursos do FNDE referentes ao Programa Nacional de Alimentação Escolar (PNAE)";36640,44;27721,23;26277,72
 2026-09-10;"Transferências do FUNDEB - Impostos e Transferências de Impostos";43140,41;43140,41;43140,41
 2026-09-11;"Outros Recursos não Vinculados";114852,99;113622,99;113622,99
 2026-09-11;"Recursos da Contribuição para o Custeio do Serviço de Iluminação Pública - COSIP";30443,20;17029,17;17029,17
@@ -885,7 +885,7 @@ data;area;empenhado_reais;liquidado_reais;pago_reais
 2026-09-17;"Transf. Fundo a Fundo de Rec. do SUS do Gov. Fed. - Bloco de Manutenção das Ações e Serviços Público";840,00;840,00;840,00
 2026-09-17;"Transferência do Salário-Educação";380,70;380,70;380,70
 2026-09-17;"Transferências do FUNDEB - Impostos e Transferências de Impostos";7105,93;7105,93;7105,93
-2026-09-18;"Outros Recursos não Vinculados";12101,73;11865,10;11742,02
+2026-09-18;"Outros Recursos não Vinculados";12101,73;11865,10;11865,10
 2026-09-18;"Transf prov do Gov Fed dest ao venc dos agentes comunit de saúde e dos agentes de combate à endemia";990,39;990,39;990,39
 2026-09-18;"Transferências Fundo a Fundo de Recursos do SUS provenientes do Governo Estadual";2528,60;2528,60;2528,60
 2026-09-21;"Outros Recursos Vinculados à Assistência Social";30000,00;30000,00;30000,00
@@ -977,7 +977,7 @@ data;area;empenhado_reais;liquidado_reais;pago_reais
 2026-10-09;"Recursos da Contribuição de Intervenção no Domínio Econômico - CIDE";600,00;0,00;0,00
 2026-10-09;"Transf. Fundo a Fundo de Rec. do SUS do Gov. Fed. - Bloco de Manutenção das Ações e Serviços Público";41980,00;22195,00;22195,00
 2026-10-09;"Transferência do Salário-Educação";21000,00;14681,38;14681,38
-2026-10-09;"Transferências Fundo a Fundo de Recursos do SUS provenientes do Governo Estadual";357,86;0,00;0,00
+2026-10-09;"Transferências Fundo a Fundo de Recursos do SUS provenientes do Governo Estadual";357,86;357,86;0,00
 2026-10-13;"Outros Recursos não Vinculados";100655,05;100655,05;100655,05
 2026-10-13;"Recursos não Vinculados de Impostos";1136,53;1136,53;1136,53
 2026-10-14;"Outros Recursos não Vinculados";86496,26;86016,18;86016,18
@@ -991,7 +991,7 @@ data;area;empenhado_reais;liquidado_reais;pago_reais
 2026-10-16;"Recursos não Vinculados de Impostos";22273,80;22273,80;22273,80
 2026-10-16;"Transf. Fundo a Fundo de Rec. do SUS do Gov. Fed. - Bloco de Manutenção das Ações e Serviços Público";732,50;132,50;132,50
 2026-10-16;"Transferência da União Referente à Compensação Financeira de Recursos Minerais";83,14;83,14;0,00
-2026-10-16;"Transferências Fundo a Fundo de Recursos do SUS provenientes do Governo Estadual";3607,96;1300,00;1300,00
+2026-10-16;"Transferências Fundo a Fundo de Recursos do SUS provenientes do Governo Estadual";3607,96;3607,96;1300,00
 2026-10-16;"Transferências do Estado referentes a Convênios e Instrumentos Congêneres vinculados à Saúde";2077,00;2077,00;2077,00
 2026-10-16;"Transferências do FUNDEB - Impostos e Transferências de Impostos";10704,67;10704,67;10704,67
 2026-10-19;"Outras Transferências de Convênios ou Instrumentos Congêneres dos Estados";7434802,28;2006983,95;2006983,95
@@ -1021,7 +1021,7 @@ data;area;empenhado_reais;liquidado_reais;pago_reais
 2026-10-22;"Transferência da União Referente à Compensação Financeira de Recursos Minerais";6635,00;6635,00;3415,00
 2026-10-22;"Transferência de Recursos do Fundo Nacional de Assistência Social - FNAS";6000,00;3526,74;3526,74
 2026-10-22;"Transferências do FUNDEB - Impostos e Transferências de Impostos";0,00;0,00;0,00
-2026-10-23;"Outros Recursos não Vinculados";5849,16;414,00;0,00
+2026-10-23;"Outros Recursos não Vinculados";5849,16;414,00;414,00
 2026-10-23;"Recursos da Contribuição de Intervenção no Domínio Econômico - CIDE";0,00;0,00;0,00
 2026-10-23;"Transf. Fundo a Fundo de Rec. do SUS do Gov. Fed. - Bloco de Manutenção das Ações e Serviços Público";390,00;390,00;390,00
 2026-10-23;"Transferências Fundo a Fundo de Recursos do SUS provenientes do Governo Estadual";1748,50;1748,50;1748,50
@@ -1041,7 +1041,7 @@ data;area;empenhado_reais;liquidado_reais;pago_reais
 2026-10-29;"Recursos não Vinculados de Impostos";1004,00;1004,00;1004,00
 2026-10-29;"Transferência de Recursos do Fundo Nacional de Assistência Social - FNAS";5184,30;5184,30;5184,30
 2026-10-29;"Transferência de Recursos dos Fundos Estaduais de Assistência Social";828,00;414,00;414,00
-2026-10-29;"Transferências Fundo a Fundo de Recursos do SUS provenientes do Governo Estadual";9800,00;5417,35;3251,94
+2026-10-29;"Transferências Fundo a Fundo de Recursos do SUS provenientes do Governo Estadual";9800,00;5417,35;4403,98
 2026-10-29;"Transferências do Estado referentes a Convênios e Instrumentos Congêneres vinculados à Saúde";1215,91;1215,91;1215,91
 2026-10-29;"Transferências do FUNDEB - Impostos e Transferências de Impostos";5611,93;5611,93;5611,93
 2026-10-30;"Outros Recursos não Vinculados";1275411,26;1272802,11;1272802,11
@@ -1057,7 +1057,7 @@ data;area;empenhado_reais;liquidado_reais;pago_reais
 2026-11-04;"Outros Recursos não Vinculados";299379,79;214422,79;170028,32
 2026-11-04;"Recursos não Vinculados de Impostos";113083,72;113083,72;56541,86
 2026-11-04;"Transferências Fundo a Fundo de Recursos do SUS provenientes do Governo Estadual";19298,00;19298,00;19298,00
-2026-11-05;"Outros Recursos não Vinculados";82068,92;65144,52;57500,39
+2026-11-05;"Outros Recursos não Vinculados";82068,92;65719,62;57500,39
 2026-11-05;"Recursos da Contribuição de Intervenção no Domínio Econômico - CIDE";4949,09;3989,09;3989,09
 2026-11-05;"Recursos não Vinculados de Impostos";3910,53;3910,53;3910,53
 2026-11-05;"Transf prov do Gov Fed dest ao venc dos agentes comunit de saúde e dos agentes de combate à endemia";1955,22;1955,22;1955,22
@@ -1067,16 +1067,16 @@ data;area;empenhado_reais;liquidado_reais;pago_reais
 2026-11-05;"Transferências do FUNDEB - Impostos e Transferências de Impostos";10710,03;10710,03;10710,03
 2026-11-06;"Demais Transferências Obrigatórias não Decorrentes de Repartições de Receitas.";16087,23;16087,23;16087,23
 2026-11-06;"Outros Recursos não Vinculados";121620,77;120139,09;57000,00
-2026-11-06;"Recursos não Vinculados de Impostos";28709,62;16309,62;10309,62
+2026-11-06;"Recursos não Vinculados de Impostos";28709,62;16309,62;16309,62
 2026-11-06;"Transf prov do Gov Fed dest ao venc dos agentes comunit de saúde e dos agentes de combate à endemia";0,00;0,00;0,00
 2026-11-06;"Transf. Fundo a Fundo de Rec. do SUS do Gov. Fed. - Bloco de Manutenção das Ações e Serviços Público";872,00;752,00;752,00
 2026-11-06;"Transferências Fundo a Fundo de Recursos do SUS provenientes do Governo Estadual";177335,24;73617,24;73617,24
 2026-11-06;"Transferências do FUNDEB - Impostos e Transferências de Impostos";3362,01;3362,01;3362,01
-2026-11-09;"Outros Recursos não Vinculados";199087,85;111076,03;108353,03
+2026-11-09;"Outros Recursos não Vinculados";199087,85;120621,98;117898,98
 2026-11-09;"Recursos não Vinculados de Impostos";18453,00;18453,00;18453,00
 2026-11-09;"Transf. Fundo a Fundo de Rec. do SUS do Gov. Fed. - Bloco de Manutenção das Ações e Serviços Público";2550,00;850,00;850,00
 2026-11-10;"Outros Recursos não Vinculados";148107,05;136026,80;126011,80
-2026-11-10;"Recursos não Vinculados de Impostos";15867,95;10244,51;10244,51
+2026-11-10;"Recursos não Vinculados de Impostos";15867,95;11909,34;10244,51
 2026-11-10;"Transferências da Política Nacional Aldir Blanc de Fomento à Cultura - Lei nº 14.399/2022";65000,00;65000,00;65000,00
 2026-11-10;"Transferências do FUNDEB - Impostos e Transferências de Impostos";3150,00;3150,00;3150,00
 2026-11-11;"Outros Recursos não Vinculados";56750,19;55628,27;54600,47
@@ -1086,10 +1086,10 @@ data;area;empenhado_reais;liquidado_reais;pago_reais
 2026-11-11;"Transferências Fundo a Fundo de Recursos do SUS provenientes do Governo Estadual";4666,00;4586,00;4586,00
 2026-11-11;"Transferências do FUNDEB - Impostos e Transferências de Impostos";6624,90;6624,90;6624,90
 2026-11-11;"Transferências do Governo Federal referente a Convênios e Instrumentos Congêneres vinculados à Saúde";485,00;485,00;485,00
-2026-11-13;"Outros Recursos não Vinculados";33426,98;25121,55;18565,14
+2026-11-13;"Outros Recursos não Vinculados";33426,98;25121,55;20565,14
 2026-11-13;"Recursos da Contribuição para o Custeio do Serviço de Iluminação Pública - COSIP";15211,20;5099,40;5099,40
 2026-11-13;"Recursos não Vinculados de Impostos";10259,59;4614,34;4614,34
-2026-11-13;"Transf. Fundo a Fundo de Rec. do SUS do Gov. Fed. - Bloco de Manutenção das Ações e Serviços Público";7247,45;4915,45;1990,45
+2026-11-13;"Transf. Fundo a Fundo de Rec. do SUS do Gov. Fed. - Bloco de Manutenção das Ações e Serviços Público";7247,45;7247,45;1990,45
 2026-11-13;"Transferência de Recursos do Fundo Nacional de Assistência Social - FNAS";20403,60;0,00;0,00
 2026-11-13;"Transferências Fundo a Fundo de Recursos do SUS provenientes do Governo Estadual";4004,40;4004,40;4004,40
 2026-11-13;"Transferências da União Referentes às participações na exploração de Petróleo e Gás Natural destinad";4760,00;0,00;0,00
@@ -1098,7 +1098,7 @@ data;area;empenhado_reais;liquidado_reais;pago_reais
 2026-11-16;"Recursos não Vinculados de Impostos";1360,20;1320,00;1320,00
 2026-11-16;"Transf. Fundo a Fundo de Rec. do SUS do Gov. Fed. - Bloco de Manutenção das Ações e Serviços Público";4481,75;3541,75;3541,75
 2026-11-16;"Transferências do FUNDEB - Complementação da União - VAAR";532,34;295,66;295,66
-2026-11-17;"Outros Recursos não Vinculados";33995,68;25123,12;21025,69
+2026-11-17;"Outros Recursos não Vinculados";33995,68;25656,12;21343,29
 2026-11-17;"Recursos não Vinculados de Impostos";6000,00;2353,58;2353,58
 2026-11-17;"Transf. Fundo a Fundo de Rec. do SUS do Gov. Fed. - Bloco de Manutenção das Ações e Serviços Público";2597,00;0,00;0,00
 2026-11-17;"Transferência de Recursos do Fundo Nacional de Assistência Social - FNAS";2350,00;0,00;0,00
@@ -1109,14 +1109,14 @@ data;area;empenhado_reais;liquidado_reais;pago_reais
 2026-11-18;"Transferência de Recursos do Fundo Nacional de Assistência Social - FNAS";472,00;0,00;0,00
 2026-11-18;"Transferências do FUNDEB - Impostos e Transferências de Impostos";25000,00;21690,26;21690,26
 2026-11-19;"Outras Transferências de Convênios ou Instrumentos Congêneres dos Estados";76110,00;0,00;0,00
-2026-11-19;"Outros Recursos não Vinculados";74973,82;42445,76;38344,07
-2026-11-19;"Recursos não Vinculados de Impostos";202954,13;101166,98;101166,98
+2026-11-19;"Outros Recursos não Vinculados";74973,82;42995,76;38844,07
+2026-11-19;"Recursos não Vinculados de Impostos";202954,13;101446,98;101166,98
 2026-11-19;"Transf prov do Gov Fed dest ao venc dos agentes comunit de saúde e dos agentes de combate à endemia";660,26;660,26;660,26
 2026-11-19;"Transf. Fundo a Fundo de Rec. do SUS do Gov. Fed. - Bloco de Manutenção das Ações e Serviços Público";2586,00;0,00;0,00
 2026-11-19;"Transferência de Recursos do Fundo Nacional de Assistência Social - FNAS";1680,05;0,00;0,00
 2026-11-19;"Transferência do Salário-Educação";31493,07;0,00;0,00
 2026-11-19;"Transferências do FUNDEB - Impostos e Transferências de Impostos";22726,29;17866,76;17866,76
-2026-11-23;"Outros Recursos não Vinculados";72458,58;3894,62;3894,62
+2026-11-23;"Outros Recursos não Vinculados";72458,58;4209,62;3894,62
 2026-11-23;"Recursos não Vinculados de Impostos";6231,53;6231,53;1215,00
 2026-11-23;"Transf. Fundo a Fundo de Rec. do SUS do Gov. Fed. - Bloco de Manutenção das Ações e Serviços Público";18000,00;16545,01;16545,01
 2026-11-23;"Transferências Fundo a Fundo de Recursos do SUS provenientes do Governo Estadual";556,03;0,00;0,00
@@ -1126,17 +1126,26 @@ data;area;empenhado_reais;liquidado_reais;pago_reais
 2026-11-24;"Recursos não Vinculados de Impostos";19650,00;15650,00;15650,00
 2026-11-25;"Outros Recursos não Vinculados";7428,58;4622,98;216,78
 2026-11-25;"Recursos não Vinculados de Impostos";1427,00;1427,00;1427,00
-2026-11-25;"Transf. Fundo a Fundo de Rec. do SUS do Gov. Fed. - Bloco de Manutenção das Ações e Serviços Público";1379,80;0,00;0,00
+2026-11-25;"Transf. Fundo a Fundo de Rec. do SUS do Gov. Fed. - Bloco de Manutenção das Ações e Serviços Público";1379,80;1379,80;0,00
 2026-11-25;"Transferências Fundo a Fundo de Recursos do SUS provenientes do Governo Estadual";1000,00;0,00;0,00
 2026-11-26;"Outros Recursos não Vinculados";9057,00;0,00;0,00
-2026-11-26;"Recursos não Vinculados de Impostos";2300,40;1780,00;1500,00
-2026-11-26;"Transf. Fundo a Fundo de Rec. do SUS do Gov. Fed. - Bloco de Manutenção das Ações e Serviços Público";3909,73;0,00;0,00
+2026-11-26;"Recursos não Vinculados de Impostos";2300,40;1780,00;1780,00
+2026-11-26;"Transf. Fundo a Fundo de Rec. do SUS do Gov. Fed. - Bloco de Manutenção das Ações e Serviços Público";3909,73;1100,18;0,00
 2026-11-26;"Transferências do FUNDEB - Complementação da União - VAAR";45,80;0,00;0,00
 2026-11-26;"Transferências do Governo Federal referente a Convênios e Instrumentos Congêneres vinculados à Saúde";450,00;0,00;0,00
-2026-11-27;"Outros Recursos não Vinculados";91545,23;82799,31;81362,91
+2026-11-27;"Outros Recursos não Vinculados";94234,23;83429,31;82697,91
 2026-11-27;"Recursos da Contribuição para o Custeio do Serviço de Iluminação Pública - COSIP";2999,40;0,00;0,00
-2026-11-27;"Recursos não Vinculados de Impostos";66699,89;26295,65;1440,00
+2026-11-27;"Recursos não Vinculados de Impostos";66699,89;26295,65;1499,90
 2026-11-27;"Transf. Fundo a Fundo de Rec. do SUS do Gov. Fed. - Bloco de Manutenção das Ações e Serviços Público";857,48;857,48;857,48
 2026-11-27;"Transferência da União Referente à Compensação Financeira de Recursos Minerais";38,99;38,99;38,99
-2026-11-27;"Transferências da União Referentes às participações na exploração de Petróleo e Gás Natural destinad";68695,14;68695,14;3600,14
-2026-11-27;"Transferências do FUNDEB - Impostos e Transferências de Impostos";18871,34;18871,34;13191,31
+2026-11-27;"Transferências da União Referentes às participações na exploração de Petróleo e Gás Natural destinad";68695,14;68695,14;37095,14
+2026-11-27;"Transferências do FUNDEB - Impostos e Transferências de Impostos";18871,34;18871,34;18871,34
+2026-11-30;"Outros Recursos não Vinculados";1221532,21;1192905,74;1009198,84
+2026-11-30;"Recursos da Contribuição para o Custeio do Serviço de Iluminação Pública - COSIP";10681,43;10681,43;8953,29
+2026-11-30;"Recursos não Vinculados de Impostos";790037,39;790037,39;469885,56
+2026-11-30;"Transf prov do Gov Fed dest ao venc dos agentes comunit de saúde e dos agentes de combate à endemia";78654,16;78654,16;78654,16
+2026-11-30;"Transf. Fundo a Fundo de Rec. do SUS do Gov. Fed. - Bloco de Manutenção das Ações e Serviços Público";68589,62;68589,62;68589,62
+2026-11-30;"Transferência de Recursos do Fundo Nacional de Assistência Social - FNAS";6113,74;6113,74;6113,74
+2026-11-30;"Transferências Fundo a Fundo de Recursos do SUS provenientes do Governo Estadual";9199,80;9199,80;9199,80
+2026-11-30;"Transferências da União Referentes às participações na exploração de Petróleo e Gás Natural destinad";31600,00;0,00;0,00
+2026-11-30;"Transferências do FUNDEB - Impostos e Transferências de Impostos";2385895,20;2385895,20;2188087,03

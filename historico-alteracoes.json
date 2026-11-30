@@ -934,5 +934,14 @@
     "campo": "e",
     "antes": 27392217,
     "depois": 27128817
+  },
+  {
+    "detectado_em": "2026-11-30",
+    "ano": 2026,
+    "mes": 6,
+    "area": "Saúde",
+    "campo": "e",
+    "antes": 534410702,
+    "depois": 534405602
   }
 ]
