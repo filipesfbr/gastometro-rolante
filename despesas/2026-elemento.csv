@@ -3,7 +3,7 @@ data;area;empenhado_reais;liquidado_reais;pago_reais
 2026-01-05;"Obrigações patronais";631,22;631,22;631,22
 2026-01-05;"Obrigações tributárias e contributivas";400,00;201,34;201,34
 2026-01-05;"Outros serviços de terceiros - pessoa física";10000,00;8973,44;8973,44
-2026-01-05;"Outros serviços de terceiros - pessoa jurídica";1320088,21;1277075,81;1275836,95
+2026-01-05;"Outros serviços de terceiros - pessoa jurídica";1320088,21;1278152,25;1276913,39
 2026-01-05;"Serviços de tecnologia da informação e comunicação - PJ";10000,00;5329,04;5329,04
 2026-01-05;"Vencimentos e vantagens fixas - pessoal civil";3517,65;3517,65;3517,65
 2026-01-06;"Material de consumo";3397,09;3397,09;3397,09
@@ -28,12 +28,12 @@ data;area;empenhado_reais;liquidado_reais;pago_reais
 2026-01-08;"Equipamentos e material permanente";0,00;0,00;0,00
 2026-01-08;"Material de consumo";11982,15;11982,15;11982,15
 2026-01-08;"Obras e instalações";7549046,67;2576169,87;2576169,87
-2026-01-08;"Obrigacoes Patronais";60700,00;56619,54;56619,54
+2026-01-08;"Obrigacoes Patronais";60700,00;58668,98;56619,54
 2026-01-08;"Obrigações patronais";254,58;254,58;254,58
 2026-01-08;"Obrigações tributárias e contributivas";416,49;416,49;416,49
 2026-01-08;"Outros serviços de terceiros - pessoa física";2970,74;2723,16;2475,60
 2026-01-08;"Outros serviços de terceiros - pessoa jurídica";152642,76;152040,22;152040,22
-2026-01-08;"Ressarcimento de Despesas de Pessoal Requisitado";170258,27;144246,50;144246,50
+2026-01-08;"Ressarcimento de Despesas de Pessoal Requisitado";170258,27;153787,79;144246,50
 2026-01-08;"Serviços de tecnologia da informação e comunicação - PJ";23096,50;23096,50;23096,50
 2026-01-08;"Subvenções econômicas";330000,00;330000,00;270000,00
 2026-01-08;"Vencimentos e vantagens fixas - pessoal civil";3318,73;3318,73;3318,73
@@ -214,7 +214,7 @@ data;area;empenhado_reais;liquidado_reais;pago_reais
 2026-02-19;"Diárias - civil";2040,00;2040,00;2040,00
 2026-02-19;"Material de consumo";44715,11;44715,11;44715,11
 2026-02-19;"Obrigações patronais";1680,43;1680,43;1680,43
-2026-02-19;"Outros serviços de terceiros - pessoa jurídica";31675,11;28925,11;28375,11
+2026-02-19;"Outros serviços de terceiros - pessoa jurídica";31675,11;28925,11;28925,11
 2026-02-19;"Serviços de tecnologia da informação e comunicação - PJ";4563,00;70,20;70,20
 2026-02-19;"Vencimentos e vantagens fixas - pessoal civil";14480,00;14480,00;14480,00
 2026-02-20;"Material de consumo";5223,17;5223,17;5223,17
@@ -435,9 +435,9 @@ data;area;empenhado_reais;liquidado_reais;pago_reais
 2026-04-16;"Passagens e despesas com locomoção";70,45;70,45;70,45
 2026-04-16;"Sentenças judiciais";25598,94;25598,94;25598,94
 2026-04-17;"Equipamentos e material permanente";1462,00;1462,00;1462,00
-2026-04-17;"Material de consumo";44533,07;33289,03;33289,03
+2026-04-17;"Material de consumo";44533,07;44533,03;33289,03
 2026-04-17;"Obras e instalações";6000,00;6000,00;6000,00
-2026-04-17;"Outros serviços de terceiros - pessoa jurídica";43153,12;43153,12;43008,12
+2026-04-17;"Outros serviços de terceiros - pessoa jurídica";43153,12;43153,12;43153,12
 2026-04-17;"Premiações culturais, artísticas, científicas, desportivas e outras";2997,00;2997,00;2997,00
 2026-04-17;"Vencimentos e vantagens fixas - pessoal civil";4086,24;4086,24;4086,24
 2026-04-20;"Diárias - civil";420,00;420,00;420,00
@@ -534,11 +534,11 @@ data;area;empenhado_reais;liquidado_reais;pago_reais
 2026-05-14;"Indenizações e restituições";30851,11;30851,11;30851,11
 2026-05-14;"Material de consumo";11779,45;11779,45;11779,45
 2026-05-14;"Obras e instalações";553384,94;62058,63;0,00
-2026-05-14;"Outros serviços de terceiros - pessoa jurídica";41813,19;41122,60;41122,60
+2026-05-14;"Outros serviços de terceiros - pessoa jurídica";41813,19;41522,60;41122,60
 2026-05-14;"Passagens e despesas com locomoção";74,90;74,90;74,90
 2026-05-14;"Serviços de tecnologia da informação e comunicação - PJ";2285,59;2285,59;2285,59
 2026-05-14;"Vencimentos e vantagens fixas - pessoal civil";260207,78;260207,78;260207,78
-2026-05-15;"Contribuições";36000,00;12000,00;12000,00
+2026-05-15;"Contribuições";36000,00;21000,00;21000,00
 2026-05-15;"Diárias - civil";11240,00;11240,00;11240,00
 2026-05-15;"Equipamentos e material permanente";3706,00;3706,00;3706,00
 2026-05-15;"Material de consumo";27145,77;27145,77;27145,77
@@ -683,7 +683,7 @@ data;area;empenhado_reais;liquidado_reais;pago_reais
 2026-06-18;"Outros serviços de terceiros - pessoa jurídica";149738,93;52344,52;52344,52
 2026-06-18;"Vencimentos e vantagens fixas - pessoal civil";5113,68;5113,68;5113,68
 2026-06-19;"Equipamentos e material permanente";16088,66;16088,66;16088,66
-2026-06-19;"Material de consumo";52733,64;49559,64;48472,84
+2026-06-19;"Material de consumo";52733,64;49559,64;49559,64
 2026-06-19;"Outros serviços de terceiros - pessoa física";12270,00;12270,00;12270,00
 2026-06-19;"Outros serviços de terceiros - pessoa jurídica";51193,39;49978,56;49978,56
 2026-06-19;"Vencimentos e vantagens fixas - pessoal civil";3155,00;3155,00;3155,00
@@ -691,7 +691,7 @@ data;area;empenhado_reais;liquidado_reais;pago_reais
 2026-06-22;"Material de consumo";26180,65;26180,65;26180,65
 2026-06-22;"Material, bem ou serviço para distribuição gratuita";7200,00;2400,00;1800,00
 2026-06-22;"Outros serviços de terceiros - pessoa física";4290,55;4290,55;4290,55
-2026-06-22;"Outros serviços de terceiros - pessoa jurídica";45259,78;36929,51;34236,51
+2026-06-22;"Outros serviços de terceiros - pessoa jurídica";45259,78;36929,51;36929,51
 2026-06-22;"Passagens e despesas com locomoção";336,29;336,29;336,29
 2026-06-22;"Premiações culturais, artísticas, científicas, desportivas e outras";2172,80;2172,80;2172,80
 2026-06-23;"Diárias - civil";660,00;660,00;660,00
@@ -794,7 +794,7 @@ data;area;empenhado_reais;liquidado_reais;pago_reais
 2026-07-14;"Material de consumo";13179,82;13179,82;13179,82
 2026-07-14;"Obras e instalações";163792,00;54008,60;54008,60
 2026-07-14;"Obrigações tributárias e contributivas";1003,32;1003,32;1003,32
-2026-07-14;"Outros serviços de terceiros - pessoa jurídica";44952,58;40013,82;35832,58
+2026-07-14;"Outros serviços de terceiros - pessoa jurídica";44952,58;40013,82;40013,82
 2026-07-15;"Contribuições";277530,00;231275,00;231275,00
 2026-07-15;"Diárias - civil";1380,00;1380,00;1380,00
 2026-07-15;"Material de consumo";5905,90;5905,90;5905,90
@@ -811,7 +811,7 @@ data;area;empenhado_reais;liquidado_reais;pago_reais
 2026-07-17;"Outros serviços de terceiros - pessoa física";900,00;900,00;900,00
 2026-07-17;"Outros serviços de terceiros - pessoa jurídica";4687,99;4327,99;4327,99
 2026-07-17;"Passagens e despesas com locomoção";168,20;168,20;168,20
-2026-07-17;"Serviços de tecnologia da informação e comunicação - PJ";1000,00;0,00;0,00
+2026-07-17;"Serviços de tecnologia da informação e comunicação - PJ";1000,00;1000,00;0,00
 2026-07-17;"Vencimentos e vantagens fixas - pessoal civil";2621,55;2621,55;2621,55
 2026-07-20;"Diárias - civil";2580,00;2580,00;2580,00
 2026-07-20;"Material de consumo";9160,54;8880,54;8880,54
@@ -872,7 +872,7 @@ data;area;empenhado_reais;liquidado_reais;pago_reais
 2026-07-31;"Vencimentos e vantagens fixas - pessoal civil";3929601,19;3929601,19;3929601,19
 2026-08-03;"Indenizações e restituições";4800,29;4800,29;4800,29
 2026-08-03;"Material de consumo";8689,28;8365,48;8365,48
-2026-08-03;"Outros serviços de terceiros - pessoa jurídica";248480,00;169727,50;163327,50
+2026-08-03;"Outros serviços de terceiros - pessoa jurídica";248480,00;216632,57;216632,57
 2026-08-03;"Sentenças judiciais";3447,30;3447,30;3447,30
 2026-08-03;"Vencimentos e vantagens fixas - pessoal civil";27956,06;27956,06;27956,06
 2026-08-04;"Material de consumo";6618,14;6309,59;6309,59
@@ -903,7 +903,7 @@ data;area;empenhado_reais;liquidado_reais;pago_reais
 2026-08-11;"Juros sobre a dívida por contrato";398094,00;398094,00;398094,00
 2026-08-11;"Material de consumo";28167,48;28167,48;28167,48
 2026-08-11;"Material, bem ou serviço para distribuição gratuita";70,56;70,56;70,56
-2026-08-11;"Outros serviços de terceiros - pessoa jurídica";62131,83;49687,32;49687,32
+2026-08-11;"Outros serviços de terceiros - pessoa jurídica";62131,83;61244,67;61244,67
 2026-08-11;"Passagens e despesas com locomoção";296,11;296,11;296,11
 2026-08-11;"Principal da dívida contratual resgatado";416027,73;416027,73;416027,73
 2026-08-11;"Vencimentos e vantagens fixas - pessoal civil";5317,25;5317,25;5317,25
@@ -923,9 +923,9 @@ data;area;empenhado_reais;liquidado_reais;pago_reais
 2026-08-14;"Material de consumo";20492,24;20492,24;20492,24
 2026-08-14;"Outros serviços de terceiros - pessoa jurídica";1905,21;1905,21;1905,21
 2026-08-14;"Passagens e despesas com locomoção";129,40;129,40;129,40
-2026-08-17;"Material de consumo";61918,12;46443,92;46415,92
+2026-08-17;"Material de consumo";61918,12;46443,92;46443,92
 2026-08-17;"Outros serviços de terceiros - pessoa física";14265,20;5706,08;5706,08
-2026-08-17;"Outros serviços de terceiros - pessoa jurídica";61717,31;45374,48;45374,48
+2026-08-17;"Outros serviços de terceiros - pessoa jurídica";61717,31;50742,36;45374,48
 2026-08-17;"Vencimentos e vantagens fixas - pessoal civil";15329,69;15329,69;15329,69
 2026-08-18;"Contribuições";15000,00;15000,00;15000,00
 2026-08-18;"Diárias - civil";2220,00;2220,00;2220,00
@@ -971,7 +971,7 @@ data;area;empenhado_reais;liquidado_reais;pago_reais
 2026-08-26;"Sentenças judiciais";892,42;892,42;892,42
 2026-08-26;"Vencimentos e vantagens fixas - pessoal civil";20894,94;20894,94;20894,94
 2026-08-27;"Contribuições";20000,00;20000,00;15000,00
-2026-08-27;"Material de consumo";71431,74;23973,21;5559,86
+2026-08-27;"Material de consumo";53057,39;5598,86;5598,86
 2026-08-27;"Obrigações tributárias e contributivas";698,40;698,40;698,40
 2026-08-27;"Outros serviços de terceiros - pessoa física";4989,46;4989,46;4989,46
 2026-08-27;"Outros serviços de terceiros - pessoa jurídica";367138,54;117262,75;117262,75
@@ -1020,13 +1020,13 @@ data;area;empenhado_reais;liquidado_reais;pago_reais
 2026-09-08;"Outros serviços de terceiros - pessoa jurídica";24085,20;24085,20;24085,20
 2026-09-08;"Passagens e despesas com locomoção";428,69;428,69;428,69
 2026-09-08;"Vencimentos e vantagens fixas - pessoal civil";45959,09;45959,09;45959,09
-2026-09-09;"Material de consumo";816724,52;662927,97;625035,56
+2026-09-09;"Material de consumo";778832,11;625035,56;625035,56
 2026-09-09;"Outros serviços de terceiros - pessoa jurídica";21157,20;21157,20;21157,20
 2026-09-09;"Passagens e despesas com locomoção";130,00;130,00;130,00
 2026-09-09;"Sentenças judiciais";8749,13;8749,13;8749,13
 2026-09-09;"Vencimentos e vantagens fixas - pessoal civil";6284,18;6284,18;6284,18
 2026-09-10;"Diárias - civil";480,00;480,00;480,00
-2026-09-10;"Material de consumo";45053,66;36134,45;34690,94
+2026-09-10;"Material de consumo";45053,66;36134,45;36134,45
 2026-09-10;"Outros serviços de terceiros - pessoa física";497,65;497,65;497,65
 2026-09-10;"Outros serviços de terceiros - pessoa jurídica";1850576,69;1240232,89;1240232,89
 2026-09-10;"Passagens e despesas com locomoção";60,00;60,00;60,00
@@ -1074,7 +1074,7 @@ data;area;empenhado_reais;liquidado_reais;pago_reais
 2026-09-22;"Outros serviços de terceiros - pessoa jurídica";16954,67;16954,67;16954,67
 2026-09-22;"Passagens e despesas com locomoção";299,96;299,96;299,96
 2026-09-23;"Equipamentos e material permanente";1780,00;1780,00;1780,00
-2026-09-23;"Material de consumo";52495,99;51749,59;51548,74
+2026-09-23;"Material de consumo";52495,99;51749,59;51683,74
 2026-09-23;"Outros serviços de terceiros - pessoa jurídica";8275,00;7370,00;7370,00
 2026-09-23;"Passagens e despesas com locomoção";11880,00;11880,00;11880,00
 2026-09-24;"Contribuições";43250,00;25950,00;25950,00
@@ -1114,7 +1114,7 @@ data;area;empenhado_reais;liquidado_reais;pago_reais
 2026-10-01;"Outros serviços de terceiros - pessoa jurídica";286636,66;200546,55;200546,55
 2026-10-01;"Sentenças judiciais";553,26;553,26;553,26
 2026-10-01;"Vencimentos e vantagens fixas - pessoal civil";782,56;782,56;782,56
-2026-10-02;"Material de consumo";16405,80;14211,73;14101,83
+2026-10-02;"Material de consumo";16405,80;14211,73;14211,73
 2026-10-02;"Outros serviços de terceiros - pessoa jurídica";21535,22;21535,22;21535,22
 2026-10-02;"Passagens e despesas com locomoção";589,60;589,60;589,60
 2026-10-02;"Premiações culturais, artísticas, científicas, desportivas e outras";264,00;264,00;264,00
@@ -1133,22 +1133,22 @@ data;area;empenhado_reais;liquidado_reais;pago_reais
 2026-10-06;"Diárias - civil";1320,00;1320,00;1320,00
 2026-10-06;"Material de consumo";1969,22;1969,22;1969,22
 2026-10-06;"Outros serviços de terceiros - pessoa física";921,00;332,71;332,71
-2026-10-06;"Outros serviços de terceiros - pessoa jurídica";35182,38;16875,42;16560,42
+2026-10-06;"Outros serviços de terceiros - pessoa jurídica";35182,38;16875,42;16875,42
 2026-10-06;"Vencimentos e vantagens fixas - pessoal civil";18214,90;18214,90;18214,90
 2026-10-07;"Material de consumo";29321,46;28522,46;28522,46
 2026-10-07;"Material, bem ou serviço para distribuição gratuita";21519,12;20919,12;20319,12
 2026-10-07;"Outros serviços de terceiros - pessoa física";11434,68;8576,01;5717,34
-2026-10-07;"Outros serviços de terceiros - pessoa jurídica";60044,70;34504,20;34504,20
+2026-10-07;"Outros serviços de terceiros - pessoa jurídica";60044,70;42504,20;34504,20
 2026-10-07;"Passagens e despesas com locomoção";201,76;201,76;201,76
 2026-10-08;"Material de consumo";31284,90;23661,68;22458,06
 2026-10-08;"Material, bem ou serviço para distribuição gratuita";9220,40;9220,40;9220,40
 2026-10-08;"Outros serviços de terceiros - pessoa jurídica";8434,12;6064,90;3654,90
 2026-10-08;"Vencimentos e vantagens fixas - pessoal civil";62653,79;62653,79;62653,79
 2026-10-09;"Contribuições";12000,00;12000,00;12000,00
-2026-10-09;"Material de consumo";22552,86;22552,86;22195,00
+2026-10-09;"Material de consumo";22552,86;22552,86;22552,86
 2026-10-09;"Obrigações tributárias e contributivas";600,00;0,00;0,00
 2026-10-09;"Outros serviços de terceiros - pessoa física";1143,25;1143,25;1143,25
-2026-10-09;"Outros serviços de terceiros - pessoa jurídica";99195,09;46901,09;46901,09
+2026-10-09;"Outros serviços de terceiros - pessoa jurídica";99195,09;66686,09;46901,09
 2026-10-09;"Passagens e despesas com locomoção";99,90;99,90;99,90
 2026-10-09;"Principal da dívida contratual resgatado";0,00;0,00;0,00
 2026-10-09;"Vencimentos e vantagens fixas - pessoal civil";4131,16;4131,16;4131,16
@@ -1166,10 +1166,10 @@ data;area;empenhado_reais;liquidado_reais;pago_reais
 2026-10-15;"Outros serviços de terceiros - pessoa jurídica";1210,46;1210,46;1210,46
 2026-10-15;"Vencimentos e vantagens fixas - pessoal civil";4205,43;4205,43;4205,43
 2026-10-16;"Equipamentos e material permanente";2077,00;2077,00;2077,00
-2026-10-16;"Material de consumo";7086,59;7086,59;5305,73
+2026-10-16;"Material de consumo";7086,59;7086,59;7086,59
 2026-10-16;"Obrigações tributárias e contributivas";83,14;83,14;0,00
 2026-10-16;"Outros serviços de terceiros - pessoa física";4900,00;4900,00;4900,00
-2026-10-16;"Outros serviços de terceiros - pessoa jurídica";2600,92;2000,92;1473,82
+2026-10-16;"Outros serviços de terceiros - pessoa jurídica";2600,92;2600,92;2000,92
 2026-10-16;"Passagens e despesas com locomoção";100,00;100,00;100,00
 2026-10-16;"Vencimentos e vantagens fixas - pessoal civil";24648,08;24648,08;24648,08
 2026-10-19;"Diárias - civil";600,00;600,00;600,00
@@ -1207,7 +1207,7 @@ data;area;empenhado_reais;liquidado_reais;pago_reais
 2026-10-28;"Diárias - civil";720,00;720,00;720,00
 2026-10-28;"Material de consumo";11590,14;8182,25;8182,25
 2026-10-28;"Obrigações tributárias e contributivas";765,56;765,56;765,56
-2026-10-28;"Outros serviços de terceiros - pessoa jurídica";9778,78;5488,78;5488,78
+2026-10-28;"Outros serviços de terceiros - pessoa jurídica";9778,78;6808,78;5488,78
 2026-10-29;"Diárias - civil";480,00;480,00;480,00
 2026-10-29;"Equipamentos e material permanente";1215,91;1215,91;1215,91
 2026-10-29;"Material de consumo";9914,87;7317,87;5860,87
@@ -1235,14 +1235,14 @@ data;area;empenhado_reais;liquidado_reais;pago_reais
 2026-11-06;"Material de consumo";5403,63;3801,95;3616,75
 2026-11-06;"Material, bem ou serviço para distribuição gratuita";16087,23;16087,23;16087,23
 2026-11-06;"Outros serviços de terceiros - pessoa física";1109,62;1109,62;1109,62
-2026-11-06;"Outros serviços de terceiros - pessoa jurídica";102827,18;30409,18;29011,18
+2026-11-06;"Outros serviços de terceiros - pessoa jurídica";102827,18;33609,18;30409,18
 2026-11-06;"Principal da dívida contratual resgatado";100655,05;100655,05;39099,16
 2026-11-06;"Sentenças judiciais";2083,72;2083,72;2083,72
 2026-11-06;"Vencimentos e vantagens fixas - pessoal civil";119820,44;76120,44;76120,44
 2026-11-09;"Diárias - civil";3180,00;3180,00;3180,00
 2026-11-09;"Material de consumo";4407,15;3976,15;1253,15
 2026-11-09;"Obrigações tributárias e contributivas";100000,00;35777,13;35777,13
-2026-11-09;"Outros serviços de terceiros - pessoa jurídica";32602,80;17090,80;17090,80
+2026-11-09;"Outros serviços de terceiros - pessoa jurídica";32602,80;17940,80;17090,80
 2026-11-09;"Passagens e despesas com locomoção";273,00;273,00;273,00
 2026-11-09;"Principal da dívida contratual resgatado";68666,66;68666,66;68666,66
 2026-11-09;"Sentenças judiciais";10961,24;10961,24;10961,24
@@ -1250,7 +1250,7 @@ data;area;empenhado_reais;liquidado_reais;pago_reais
 2026-11-10;"Obras e instalações";5561,79;5561,79;5561,79
 2026-11-10;"Outros auxílios financeiros a pessoas físicas";35000,00;35000,00;25000,00
 2026-11-10;"Outros serviços de terceiros - pessoa física";19292,26;9646,13;9646,13
-2026-11-10;"Outros serviços de terceiros - pessoa jurídica";15015,45;11056,84;9392,01
+2026-11-10;"Outros serviços de terceiros - pessoa jurídica";15015,45;11056,84;11056,84
 2026-11-10;"Subvenções econômicas";40000,00;40000,00;40000,00
 2026-11-10;"Subvenções sociais";90000,00;90000,00;90000,00
 2026-11-11;"Contribuições";16000,00;16000,00;16000,00
@@ -1263,7 +1263,7 @@ data;area;empenhado_reais;liquidado_reais;pago_reais
 2026-11-11;"Premiações culturais, artísticas, científicas, desportivas e outras";2800,00;2800,00;2800,00
 2026-11-11;"Sentenças judiciais";3461,26;3461,26;3461,26
 2026-11-13;"Equipamentos e material permanente";13050,00;0,00;0,00
-2026-11-13;"Material de consumo";74670,19;47875,21;38061,80
+2026-11-13;"Material de consumo";74670,19;47875,21;40393,80
 2026-11-13;"Outros serviços de terceiros - pessoa física";10940,70;10040,70;10040,70
 2026-11-13;"Outros serviços de terceiros - pessoa jurídica";16354,80;7873,70;7873,70
 2026-11-13;"Passagens e despesas com locomoção";196,88;196,88;196,88
@@ -1277,9 +1277,9 @@ data;area;empenhado_reais;liquidado_reais;pago_reais
 2026-11-16;"Passagens e despesas com locomoção";790,90;790,90;790,90
 2026-11-16;"Premiações culturais, artísticas, científicas, desportivas e outras";3700,00;3700,00;0,00
 2026-11-16;"Vencimentos e vantagens fixas - pessoal civil";242,09;242,09;242,09
-2026-11-17;"Material de consumo";7738,99;3509,83;756,00
+2026-11-17;"Material de consumo";7738,99;3509,83;979,00
 2026-11-17;"Outros serviços de terceiros - pessoa física";1067,42;1067,42;1067,42
-2026-11-17;"Outros serviços de terceiros - pessoa jurídica";43587,17;27878,33;26319,33
+2026-11-17;"Outros serviços de terceiros - pessoa jurídica";43587,17;27878,33;26813,33
 2026-11-17;"Passagens e despesas com locomoção";60,00;60,00;60,00
 2026-11-17;"Sentenças judiciais";1295,10;1295,10;1295,10
 2026-11-17;"Vencimentos e vantagens fixas - pessoal civil";291,35;291,35;291,35
@@ -1290,38 +1290,47 @@ data;area;empenhado_reais;liquidado_reais;pago_reais
 2026-11-19;"Contribuições";200000,00;100000,00;100000,00
 2026-11-19;"Diárias - civil";360,00;360,00;360,00
 2026-11-19;"Material de consumo";42525,75;4915,69;1314,00
-2026-11-19;"Outros serviços de terceiros - pessoa jurídica";166795,75;54191,95;53361,95
+2026-11-19;"Outros serviços de terceiros - pessoa jurídica";166795,75;54191,95;54191,95
 2026-11-19;"Vencimentos e vantagens fixas - pessoal civil";3502,12;3502,12;3502,12
 2026-11-23;"Material de consumo";27656,03;20776,05;20776,05
 2026-11-23;"Outros serviços de terceiros - pessoa física";5016,53;5016,53;0,00
-2026-11-23;"Outros serviços de terceiros - pessoa jurídica";64053,20;673,20;358,20
+2026-11-23;"Outros serviços de terceiros - pessoa jurídica";64053,20;673,20;673,20
 2026-11-23;"Passagens e despesas com locomoção";520,38;520,38;520,38
 2026-11-24;"Material de consumo";15388,76;15388,76;15117,00
 2026-11-24;"Obras e instalações";126879,30;0,00;0,00
 2026-11-24;"Outros serviços de terceiros - pessoa jurídica";5902,39;708,39;708,39
 2026-11-24;"Vencimentos e vantagens fixas - pessoal civil";6508,32;6508,32;6508,32
 2026-11-25;"Equipamentos e material permanente";897,00;897,00;897,00
-2026-11-25;"Material de consumo";5066,00;5066,00;0,00
+2026-11-25;"Material de consumo";5066,00;5066,00;1379,80
 2026-11-25;"Outros serviços de terceiros - pessoa jurídica";5272,38;1466,78;746,78
 2026-11-26;"Diárias - civil";1440,00;1440,00;1440,00
-2026-11-26;"Material de consumo";7333,75;0,00;0,00
-2026-11-26;"Material, bem ou serviço para distribuição gratuita";1100,18;1100,18;0,00
-2026-11-26;"Outros serviços de terceiros - pessoa jurídica";5829,00;280,00;280,00
+2026-11-26;"Material de consumo";7232,75;1778,00;0,00
+2026-11-26;"Material, bem ou serviço para distribuição gratuita";1100,18;1100,18;1100,18
+2026-11-26;"Outros serviços de terceiros - pessoa jurídica";5829,00;560,00;280,00
 2026-11-26;"Passagens e despesas com locomoção";60,00;60,00;60,00
 2026-11-27;"Diárias - civil";1440,00;1440,00;1440,00
-2026-11-27;"Material de consumo";80959,83;69216,48;36986,48
+2026-11-27;"Material de consumo";80959,83;72278,23;37616,48
 2026-11-27;"Obrigações tributárias e contributivas";1005,13;1005,13;1005,13
 2026-11-27;"Outros serviços de terceiros - pessoa jurídica";9469,49;3208,53;3208,53
-2026-11-27;"Passagens e despesas com locomoção";850,68;850,68;749,28
+2026-11-27;"Passagens e despesas com locomoção";850,68;850,68;850,68
 2026-11-27;"Ressarcimento de Despesas de Pessoal Requisitado";61000,00;24795,75;0,00
 2026-11-27;"Sentenças judiciais";78800,00;78800,00;78800,00
 2026-11-27;"Vencimentos e vantagens fixas - pessoal civil";18871,34;18871,34;18871,34
 2026-11-30;"Aposentadorias, reserva remunerada e reformas";23369,40;23369,40;23369,40
-2026-11-30;"Diárias - civil";60,00;60,00;0,00
+2026-11-30;"Diárias - civil";60,00;60,00;60,00
 2026-11-30;"Indenizações e restituições";8415,36;8415,36;8415,36
-2026-11-30;"Material de consumo";60226,47;0,00;0,00
-2026-11-30;"Obrigações patronais";703335,04;703335,04;0,00
+2026-11-30;"Material de consumo";60226,47;5286,47;0,00
+2026-11-30;"Obrigações patronais";704399,04;704399,04;0,00
+2026-11-30;"Obrigações tributárias e contributivas";37763,37;37763,37;0,00
 2026-11-30;"Outras despesas variáveis - pessoal civil";33559,42;33559,42;33559,42
-2026-11-30;"Outros serviços de terceiros - pessoa física";154557,84;154557,84;154557,84
+2026-11-30;"Outros serviços de terceiros - pessoa física";154750,04;154750,04;154750,04
+2026-11-30;"Outros serviços de terceiros - pessoa jurídica";16776,15;2214,76;2214,76
 2026-11-30;"Pensões";21876,51;21876,51;21876,51
-2026-11-30;"Vencimentos e vantagens fixas - pessoal civil";3596903,51;3596903,51;3596903,51
+2026-11-30;"Vencimentos e vantagens fixas - pessoal civil";3597223,51;3597223,51;3597223,51
+2026-12-01;"Contribuições";5000,00;5000,00;0,00
+2026-12-01;"Equipamentos e material permanente";539,10;0,00;0,00
+2026-12-01;"Material de consumo";75887,64;56266,76;0,00
+2026-12-01;"Outros serviços de terceiros - pessoa física";250,00;0,00;0,00
+2026-12-01;"Outros serviços de terceiros - pessoa jurídica";28838,82;2970,00;0,00
+2026-12-01;"Serviços de tecnologia da informação e comunicação - PJ";38795,91;0,00;0,00
+2026-12-01;"Vencimentos e vantagens fixas - pessoal civil";7658,73;7658,73;4160,06

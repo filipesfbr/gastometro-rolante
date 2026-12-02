@@ -943,5 +943,23 @@
     "campo": "e",
     "antes": 534410702,
     "depois": 534405602
+  },
+  {
+    "detectado_em": "2026-12-02",
+    "ano": 2026,
+    "mes": 8,
+    "area": "Educação",
+    "campo": "e",
+    "antes": 373908692,
+    "depois": 372071257
+  },
+  {
+    "detectado_em": "2026-12-02",
+    "ano": 2026,
+    "mes": 9,
+    "area": "Educação",
+    "campo": "e",
+    "antes": 410167631,
+    "depois": 406378390
   }
 ]
