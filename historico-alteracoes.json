@@ -961,5 +961,50 @@
     "campo": "e",
     "antes": 410167631,
     "depois": 406378390
+  },
+  {
+    "detectado_em": "2026-12-03",
+    "ano": 2026,
+    "mes": 1,
+    "area": "Administração",
+    "campo": "e",
+    "antes": 217665023,
+    "depois": 217615941
+  },
+  {
+    "detectado_em": "2026-12-03",
+    "ano": 2026,
+    "mes": 2,
+    "area": "Urbanismo",
+    "campo": "e",
+    "antes": 13413301,
+    "depois": 13316380
+  },
+  {
+    "detectado_em": "2026-12-03",
+    "ano": 2026,
+    "mes": 8,
+    "area": "Educação",
+    "campo": "e",
+    "antes": 372071257,
+    "depois": 372067539
+  },
+  {
+    "detectado_em": "2026-12-03",
+    "ano": 2026,
+    "mes": 9,
+    "area": "Educação",
+    "campo": "e",
+    "antes": 406378390,
+    "depois": 406378300
+  },
+  {
+    "detectado_em": "2026-12-03",
+    "ano": 2026,
+    "mes": 11,
+    "area": "Urbanismo",
+    "campo": "e",
+    "antes": 20279616,
+    "depois": 20278606
   }
 ]
