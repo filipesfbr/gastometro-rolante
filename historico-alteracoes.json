@@ -1006,5 +1006,68 @@
     "campo": "e",
     "antes": 20279616,
     "depois": 20278606
+  },
+  {
+    "detectado_em": "2026-12-04",
+    "ano": 2026,
+    "mes": 1,
+    "area": "Administração",
+    "campo": "e",
+    "antes": 217615941,
+    "depois": 211482441
+  },
+  {
+    "detectado_em": "2026-12-04",
+    "ano": 2026,
+    "mes": 5,
+    "area": "Urbanismo",
+    "campo": "e",
+    "antes": 101604223,
+    "depois": 101556557
+  },
+  {
+    "detectado_em": "2026-12-04",
+    "ano": 2026,
+    "mes": 7,
+    "area": "Administração",
+    "campo": "e",
+    "antes": 127810545,
+    "depois": 127780845
+  },
+  {
+    "detectado_em": "2026-12-04",
+    "ano": 2026,
+    "mes": 8,
+    "area": "Saúde",
+    "campo": "e",
+    "antes": 167743952,
+    "depois": 167535452
+  },
+  {
+    "detectado_em": "2026-12-04",
+    "ano": 2026,
+    "mes": 9,
+    "area": "Saúde",
+    "campo": "e",
+    "antes": 255216412,
+    "depois": 255206312
+  },
+  {
+    "detectado_em": "2026-12-04",
+    "ano": 2026,
+    "mes": 10,
+    "area": "Administração",
+    "campo": "e",
+    "antes": 88998435,
+    "depois": 88992157
+  },
+  {
+    "detectado_em": "2026-12-04",
+    "ano": 2026,
+    "mes": 11,
+    "area": "Administração",
+    "campo": "e",
+    "antes": 82127750,
+    "depois": 82113250
   }
 ]
