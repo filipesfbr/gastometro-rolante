@@ -1069,5 +1069,59 @@
     "campo": "e",
     "antes": 82127750,
     "depois": 82113250
+  },
+  {
+    "detectado_em": "2026-12-07",
+    "ano": 2026,
+    "mes": 3,
+    "area": "Assistência Social",
+    "campo": "e",
+    "antes": 16625049,
+    "depois": 16214039
+  },
+  {
+    "detectado_em": "2026-12-07",
+    "ano": 2026,
+    "mes": 4,
+    "area": "Assistência Social",
+    "campo": "e",
+    "antes": 16868993,
+    "depois": 16189993
+  },
+  {
+    "detectado_em": "2026-12-07",
+    "ano": 2026,
+    "mes": 5,
+    "area": "Assistência Social",
+    "campo": "e",
+    "antes": 19705546,
+    "depois": 19553546
+  },
+  {
+    "detectado_em": "2026-12-07",
+    "ano": 2026,
+    "mes": 9,
+    "area": "Assistência Social",
+    "campo": "e",
+    "antes": 30776555,
+    "depois": 30745362
+  },
+  {
+    "detectado_em": "2026-12-07",
+    "ano": 2026,
+    "mes": 9,
+    "area": "Educação",
+    "campo": "e",
+    "antes": 406378300,
+    "depois": 406148376
+  },
+  {
+    "detectado_em": "2026-12-07",
+    "ano": 2026,
+    "mes": 11,
+    "area": "Administração",
+    "campo": "e",
+    "antes": 82113250,
+    "depois": 81194450
   }
 ]
