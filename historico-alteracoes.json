@@ -1123,5 +1123,77 @@
     "campo": "e",
     "antes": 82113250,
     "depois": 81194450
+  },
+  {
+    "detectado_em": "2026-12-08",
+    "ano": 2026,
+    "mes": 1,
+    "area": "Administração",
+    "campo": "e",
+    "antes": 211482441,
+    "depois": 211449099
+  },
+  {
+    "detectado_em": "2026-12-08",
+    "ano": 2026,
+    "mes": 1,
+    "area": "Agricultura",
+    "campo": "e",
+    "antes": 93736148,
+    "depois": 93444601
+  },
+  {
+    "detectado_em": "2026-12-08",
+    "ano": 2026,
+    "mes": 1,
+    "area": "Transporte",
+    "campo": "e",
+    "antes": 52314692,
+    "depois": 52077532
+  },
+  {
+    "detectado_em": "2026-12-08",
+    "ano": 2026,
+    "mes": 1,
+    "area": "Urbanismo",
+    "campo": "e",
+    "antes": 1093486535,
+    "depois": 1093380786
+  },
+  {
+    "detectado_em": "2026-12-08",
+    "ano": 2026,
+    "mes": 4,
+    "area": "Agricultura",
+    "campo": "e",
+    "antes": 29763520,
+    "depois": 29476992
+  },
+  {
+    "detectado_em": "2026-12-08",
+    "ano": 2026,
+    "mes": 7,
+    "area": "Administração",
+    "campo": "e",
+    "antes": 127780845,
+    "depois": 127753981
+  },
+  {
+    "detectado_em": "2026-12-08",
+    "ano": 2026,
+    "mes": 7,
+    "area": "Transporte",
+    "campo": "e",
+    "antes": 30280221,
+    "depois": 30128468
+  },
+  {
+    "detectado_em": "2026-12-08",
+    "ano": 2026,
+    "mes": 11,
+    "area": "Administração",
+    "campo": "e",
+    "antes": 81194450,
+    "depois": 81182449
   }
 ]

@@ -235,7 +235,7 @@ data;area;empenhado_reais;liquidado_reais;pago_reais
 2025-02-25;"Contribuições";22000,00;22000,00;22000,00
 2025-02-25;"Diárias - civil";750,00;750,00;750,00
 2025-02-25;"Material de consumo";6037,40;6037,40;6037,40
-2025-02-25;"Obras e instalações";677707,25;626814,56;626814,56
+2025-02-25;"Obras e instalações";677707,25;677707,25;626814,56
 2025-02-25;"Outros serviços de terceiros - pessoa física";13350,40;13350,40;13350,40
 2025-02-25;"Outros serviços de terceiros - pessoa jurídica";6042,67;6042,67;6042,67
 2025-02-25;"Passagens e despesas com locomoção";49,55;49,55;49,55
@@ -1713,7 +1713,7 @@ data;area;empenhado_reais;liquidado_reais;pago_reais
 2025-12-30;"Equipamentos e material permanente";350,00;350,00;350,00
 2025-12-30;"Indenizações e restituições";11007,93;11007,93;11007,93
 2025-12-30;"Material de consumo";36808,53;36808,53;36808,53
-2025-12-30;"Obras e instalações";768130,79;680140,83;680140,83
+2025-12-30;"Obras e instalações";768130,79;759296,38;759296,38
 2025-12-30;"Obrigações patronais";611598,59;611598,59;611598,59
 2025-12-30;"Obrigações tributárias e contributivas";99347,82;99347,82;99347,82
 2025-12-30;"Outras despesas variáveis - pessoal civil";40700,26;40700,26;40700,26
