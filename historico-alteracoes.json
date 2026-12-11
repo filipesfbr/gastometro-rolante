@@ -1276,5 +1276,23 @@
     "campo": "e",
     "antes": 16075531,
     "depois": 15785531
+  },
+  {
+    "detectado_em": "2026-12-10",
+    "ano": 2026,
+    "mes": 1,
+    "area": "Administração",
+    "campo": "e",
+    "antes": 211377663,
+    "depois": 211375463
+  },
+  {
+    "detectado_em": "2026-12-10",
+    "ano": 2026,
+    "mes": 11,
+    "area": "Educação",
+    "campo": "e",
+    "antes": 314626479,
+    "depois": 314558479
   }
 ]
