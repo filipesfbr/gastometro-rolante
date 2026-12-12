@@ -1294,5 +1294,32 @@
     "campo": "e",
     "antes": 314626479,
     "depois": 314558479
+  },
+  {
+    "detectado_em": "2026-12-11",
+    "ano": 2026,
+    "mes": 6,
+    "area": "Educação",
+    "campo": "e",
+    "antes": 373282418,
+    "depois": 373271349
+  },
+  {
+    "detectado_em": "2026-12-11",
+    "ano": 2026,
+    "mes": 10,
+    "area": "Educação",
+    "campo": "e",
+    "antes": 341549677,
+    "depois": 341239266
+  },
+  {
+    "detectado_em": "2026-12-11",
+    "ano": 2026,
+    "mes": 11,
+    "area": "Educação",
+    "campo": "e",
+    "antes": 314558479,
+    "depois": 314478479
   }
 ]
