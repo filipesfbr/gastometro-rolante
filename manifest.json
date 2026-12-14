@@ -1,5 +1,5 @@
 {
-  "coletado_em": "2026-12-12T22:35:05-03:00",
+  "coletado_em": "2026-12-13T22:21:19-03:00",
   "fonte": {
     "portal": "https://transparencia.abase.com.br/home/apvqyIT7vjY=",
     "api": "https://apitransparencia.abase.com.br/",
@@ -1527,6 +1527,6 @@
     "emprestimos/receitas.json": "sha256:daf95a697587eec37f73ebda659c2feafbe566e68f40c4e6fa425cd690f8a599",
     "populacao.json": "sha256:53ef5d5b7e24fbf228a861462f830b75f820a11a989cac4a858aef28a16bdd92",
     "historico-alteracoes.json": "sha256:de411cb91653a3ea9fd7539817a36ccb1e7a0edf6189666f224fe60fea41ebe2",
-    "site.json": "sha256:339ee2ebd3814c9d1957c1cb5dc1fa94c9e1d399627292caef6c53692637b0fe"
+    "site.json": "sha256:6cc81a4d204d5011c3df3f7a25d9de77ccf2fbef5a14172ac4f7932f6338b84a"
   }
 }
