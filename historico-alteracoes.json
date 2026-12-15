@@ -1321,5 +1321,50 @@
     "campo": "e",
     "antes": 314558479,
     "depois": 314478479
+  },
+  {
+    "detectado_em": "2026-12-15",
+    "ano": 2026,
+    "mes": 1,
+    "area": "Urbanismo",
+    "campo": "e",
+    "antes": 1091726348,
+    "depois": 1091282794
+  },
+  {
+    "detectado_em": "2026-12-15",
+    "ano": 2026,
+    "mes": 4,
+    "area": "Transporte",
+    "campo": "e",
+    "antes": 64027184,
+    "depois": 64027180
+  },
+  {
+    "detectado_em": "2026-12-15",
+    "ano": 2026,
+    "mes": 5,
+    "area": "Transporte",
+    "campo": "e",
+    "antes": 26408604,
+    "depois": 26408594
+  },
+  {
+    "detectado_em": "2026-12-15",
+    "ano": 2026,
+    "mes": 7,
+    "area": "Administração",
+    "campo": "e",
+    "antes": 127753981,
+    "depois": 127743129
+  },
+  {
+    "detectado_em": "2026-12-15",
+    "ano": 2026,
+    "mes": 11,
+    "area": "Transporte",
+    "campo": "e",
+    "antes": 25330537,
+    "depois": 25274335
   }
 ]
