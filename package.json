@@ -1,6 +1,6 @@
 {
   "name": "gastometro-rolante",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "private": true,
   "type": "module",
   "description": "Quanto a Prefeitura de Rolante-RS gasta e em quê, com dados do Portal da Transparência. Site independente.",
