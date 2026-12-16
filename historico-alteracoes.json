@@ -1366,5 +1366,149 @@
     "campo": "e",
     "antes": 25330537,
     "depois": 25274335
+  },
+  {
+    "detectado_em": "2026-12-16",
+    "ano": 2026,
+    "mes": 1,
+    "area": "Administração",
+    "campo": "e",
+    "antes": 211375463,
+    "depois": 208914124
+  },
+  {
+    "detectado_em": "2026-12-16",
+    "ano": 2026,
+    "mes": 1,
+    "area": "Encargos Especiais",
+    "campo": "e",
+    "antes": 113413032,
+    "depois": 113393166
+  },
+  {
+    "detectado_em": "2026-12-16",
+    "ano": 2026,
+    "mes": 1,
+    "area": "Saúde",
+    "campo": "e",
+    "antes": 761826742,
+    "depois": 761796365
+  },
+  {
+    "detectado_em": "2026-12-16",
+    "ano": 2026,
+    "mes": 4,
+    "area": "Administração",
+    "campo": "e",
+    "antes": 160820232,
+    "depois": 160792905
+  },
+  {
+    "detectado_em": "2026-12-16",
+    "ano": 2026,
+    "mes": 5,
+    "area": "Educação",
+    "campo": "e",
+    "antes": 490300924,
+    "depois": 490125924
+  },
+  {
+    "detectado_em": "2026-12-16",
+    "ano": 2026,
+    "mes": 6,
+    "area": "Assistência Social",
+    "campo": "e",
+    "antes": 15785791,
+    "depois": 15781491
+  },
+  {
+    "detectado_em": "2026-12-16",
+    "ano": 2026,
+    "mes": 8,
+    "area": "Administração",
+    "campo": "e",
+    "antes": 89306558,
+    "depois": 89297658
+  },
+  {
+    "detectado_em": "2026-12-16",
+    "ano": 2026,
+    "mes": 9,
+    "area": "Assistência Social",
+    "campo": "e",
+    "antes": 30745362,
+    "depois": 30478262
+  },
+  {
+    "detectado_em": "2026-12-16",
+    "ano": 2026,
+    "mes": 10,
+    "area": "Administração",
+    "campo": "e",
+    "antes": 88992157,
+    "depois": 88749042
+  },
+  {
+    "detectado_em": "2026-12-16",
+    "ano": 2026,
+    "mes": 10,
+    "area": "Desporto e Lazer",
+    "campo": "e",
+    "antes": 7776473,
+    "depois": 7596473
+  },
+  {
+    "detectado_em": "2026-12-16",
+    "ano": 2026,
+    "mes": 10,
+    "area": "Encargos Especiais",
+    "campo": "e",
+    "antes": 23445235,
+    "depois": 23385235
+  },
+  {
+    "detectado_em": "2026-12-16",
+    "ano": 2026,
+    "mes": 10,
+    "area": "Transporte",
+    "campo": "e",
+    "antes": 27128817,
+    "depois": 27037637
+  },
+  {
+    "detectado_em": "2026-12-16",
+    "ano": 2026,
+    "mes": 11,
+    "area": "Administração",
+    "campo": "e",
+    "antes": 81182449,
+    "depois": 81158353
+  },
+  {
+    "detectado_em": "2026-12-16",
+    "ano": 2026,
+    "mes": 11,
+    "area": "Cultura",
+    "campo": "e",
+    "antes": 26330986,
+    "depois": 26211586
+  },
+  {
+    "detectado_em": "2026-12-16",
+    "ano": 2026,
+    "mes": 11,
+    "area": "Encargos Especiais",
+    "campo": "e",
+    "antes": 46145345,
+    "depois": 42799723
+  },
+  {
+    "detectado_em": "2026-12-16",
+    "ano": 2026,
+    "mes": 11,
+    "area": "Transporte",
+    "campo": "e",
+    "antes": 25274335,
+    "depois": 25135235
   }
 ]
