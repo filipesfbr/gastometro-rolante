@@ -1510,5 +1510,122 @@
     "campo": "e",
     "antes": 25274335,
     "depois": 25135235
+  },
+  {
+    "detectado_em": "2026-12-16",
+    "ano": 2026,
+    "mes": 1,
+    "area": "Saúde",
+    "campo": "e",
+    "antes": 761796365,
+    "depois": 761209150
+  },
+  {
+    "detectado_em": "2026-12-16",
+    "ano": 2026,
+    "mes": 2,
+    "area": "Saúde",
+    "campo": "e",
+    "antes": 64925546,
+    "depois": 64910666
+  },
+  {
+    "detectado_em": "2026-12-16",
+    "ano": 2026,
+    "mes": 3,
+    "area": "Assistência Social",
+    "campo": "e",
+    "antes": 16214039,
+    "depois": 16194305
+  },
+  {
+    "detectado_em": "2026-12-16",
+    "ano": 2026,
+    "mes": 3,
+    "area": "Saúde",
+    "campo": "e",
+    "antes": 175585502,
+    "depois": 175325848
+  },
+  {
+    "detectado_em": "2026-12-16",
+    "ano": 2026,
+    "mes": 4,
+    "area": "Saúde",
+    "campo": "e",
+    "antes": 191644676,
+    "depois": 191621432
+  },
+  {
+    "detectado_em": "2026-12-16",
+    "ano": 2026,
+    "mes": 5,
+    "area": "Saúde",
+    "campo": "e",
+    "antes": 230232132,
+    "depois": 229779332
+  },
+  {
+    "detectado_em": "2026-12-16",
+    "ano": 2026,
+    "mes": 6,
+    "area": "Saúde",
+    "campo": "e",
+    "antes": 534404762,
+    "depois": 526840401
+  },
+  {
+    "detectado_em": "2026-12-16",
+    "ano": 2026,
+    "mes": 7,
+    "area": "Saúde",
+    "campo": "e",
+    "antes": 153229270,
+    "depois": 152916270
+  },
+  {
+    "detectado_em": "2026-12-16",
+    "ano": 2026,
+    "mes": 8,
+    "area": "Saúde",
+    "campo": "e",
+    "antes": 167535452,
+    "depois": 167500752
+  },
+  {
+    "detectado_em": "2026-12-16",
+    "ano": 2026,
+    "mes": 9,
+    "area": "Educação",
+    "campo": "e",
+    "antes": 402839024,
+    "depois": 401364887
+  },
+  {
+    "detectado_em": "2026-12-16",
+    "ano": 2026,
+    "mes": 9,
+    "area": "Saúde",
+    "campo": "e",
+    "antes": 255139761,
+    "depois": 255138261
+  },
+  {
+    "detectado_em": "2026-12-16",
+    "ano": 2026,
+    "mes": 10,
+    "area": "Administração",
+    "campo": "e",
+    "antes": 88749042,
+    "depois": 88746042
+  },
+  {
+    "detectado_em": "2026-12-16",
+    "ano": 2026,
+    "mes": 10,
+    "area": "Educação",
+    "campo": "e",
+    "antes": 341239266,
+    "depois": 340766211
   }
 ]
