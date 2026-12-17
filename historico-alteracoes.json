@@ -1627,5 +1627,68 @@
     "campo": "e",
     "antes": 341239266,
     "depois": 340766211
+  },
+  {
+    "detectado_em": "2026-12-17",
+    "ano": 2026,
+    "mes": 1,
+    "area": "Urbanismo",
+    "campo": "e",
+    "antes": 1091282794,
+    "depois": 666669024
+  },
+  {
+    "detectado_em": "2026-12-17",
+    "ano": 2026,
+    "mes": 2,
+    "area": "Saúde",
+    "campo": "e",
+    "antes": 64910666,
+    "depois": 64900666
+  },
+  {
+    "detectado_em": "2026-12-17",
+    "ano": 2026,
+    "mes": 5,
+    "area": "Segurança Pública",
+    "campo": "e",
+    "antes": 5631770,
+    "depois": 4431770
+  },
+  {
+    "detectado_em": "2026-12-17",
+    "ano": 2026,
+    "mes": 7,
+    "area": "Desporto e Lazer",
+    "campo": "e",
+    "antes": 27224045,
+    "depois": 27122675
+  },
+  {
+    "detectado_em": "2026-12-17",
+    "ano": 2026,
+    "mes": 8,
+    "area": "Assistência Social",
+    "campo": "e",
+    "antes": 26443753,
+    "depois": 25206420
+  },
+  {
+    "detectado_em": "2026-12-17",
+    "ano": 2026,
+    "mes": 9,
+    "area": "Cultura",
+    "campo": "p",
+    "antes": 2551145,
+    "depois": 2379145
+  },
+  {
+    "detectado_em": "2026-12-17",
+    "ano": 2026,
+    "mes": 10,
+    "area": "Urbanismo",
+    "campo": "e",
+    "antes": 771841197,
+    "depois": 421042942
   }
 ]
