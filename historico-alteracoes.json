@@ -1690,5 +1690,203 @@
     "campo": "e",
     "antes": 771841197,
     "depois": 421042942
+  },
+  {
+    "detectado_em": "2026-12-18",
+    "ano": 2026,
+    "mes": 1,
+    "area": "Administração",
+    "campo": "e",
+    "antes": 208914124,
+    "depois": 208899124
+  },
+  {
+    "detectado_em": "2026-12-18",
+    "ano": 2026,
+    "mes": 2,
+    "area": "Administração",
+    "campo": "e",
+    "antes": 101172578,
+    "depois": 101158078
+  },
+  {
+    "detectado_em": "2026-12-18",
+    "ano": 2026,
+    "mes": 5,
+    "area": "Urbanismo",
+    "campo": "e",
+    "antes": 101556557,
+    "depois": 101550057
+  },
+  {
+    "detectado_em": "2026-12-18",
+    "ano": 2026,
+    "mes": 6,
+    "area": "Assistência Social",
+    "campo": "e",
+    "antes": 15781491,
+    "depois": 15406719
+  },
+  {
+    "detectado_em": "2026-12-18",
+    "ano": 2026,
+    "mes": 6,
+    "area": "Desporto e Lazer",
+    "campo": "e",
+    "antes": 3316013,
+    "depois": 3269613
+  },
+  {
+    "detectado_em": "2026-12-18",
+    "ano": 2026,
+    "mes": 7,
+    "area": "Desporto e Lazer",
+    "campo": "e",
+    "antes": 27122675,
+    "depois": 26872675
+  },
+  {
+    "detectado_em": "2026-12-18",
+    "ano": 2026,
+    "mes": 7,
+    "area": "Saúde",
+    "campo": "e",
+    "antes": 152916270,
+    "depois": 151750781
+  },
+  {
+    "detectado_em": "2026-12-18",
+    "ano": 2026,
+    "mes": 8,
+    "area": "Desporto e Lazer",
+    "campo": "e",
+    "antes": 14143260,
+    "depois": 13593260
+  },
+  {
+    "detectado_em": "2026-12-18",
+    "ano": 2026,
+    "mes": 8,
+    "area": "Saúde",
+    "campo": "e",
+    "antes": 167500752,
+    "depois": 166100752
+  },
+  {
+    "detectado_em": "2026-12-18",
+    "ano": 2026,
+    "mes": 8,
+    "area": "Urbanismo",
+    "campo": "e",
+    "antes": 60558378,
+    "depois": 45129246
+  },
+  {
+    "detectado_em": "2026-12-18",
+    "ano": 2026,
+    "mes": 9,
+    "area": "Administração",
+    "campo": "e",
+    "antes": 84098050,
+    "depois": 84088051
+  },
+  {
+    "detectado_em": "2026-12-18",
+    "ano": 2026,
+    "mes": 9,
+    "area": "Desporto e Lazer",
+    "campo": "e",
+    "antes": 34466078,
+    "depois": 34450693
+  },
+  {
+    "detectado_em": "2026-12-18",
+    "ano": 2026,
+    "mes": 9,
+    "area": "Saúde",
+    "campo": "e",
+    "antes": 255138261,
+    "depois": 255112261
+  },
+  {
+    "detectado_em": "2026-12-18",
+    "ano": 2026,
+    "mes": 9,
+    "area": "Transporte",
+    "campo": "e",
+    "antes": 33689354,
+    "depois": 33566354
+  },
+  {
+    "detectado_em": "2026-12-18",
+    "ano": 2026,
+    "mes": 9,
+    "area": "Urbanismo",
+    "campo": "e",
+    "antes": 20937940,
+    "depois": 19482910
+  },
+  {
+    "detectado_em": "2026-12-18",
+    "ano": 2026,
+    "mes": 10,
+    "area": "Administração",
+    "campo": "e",
+    "antes": 88746042,
+    "depois": 88740042
+  },
+  {
+    "detectado_em": "2026-12-18",
+    "ano": 2026,
+    "mes": 10,
+    "area": "Assistência Social",
+    "campo": "e",
+    "antes": 23835141,
+    "depois": 23834823
+  },
+  {
+    "detectado_em": "2026-12-18",
+    "ano": 2026,
+    "mes": 10,
+    "area": "Transporte",
+    "campo": "e",
+    "antes": 27037637,
+    "depois": 27002637
+  },
+  {
+    "detectado_em": "2026-12-18",
+    "ano": 2026,
+    "mes": 11,
+    "area": "Administração",
+    "campo": "e",
+    "antes": 81158353,
+    "depois": 80455358
+  },
+  {
+    "detectado_em": "2026-12-18",
+    "ano": 2026,
+    "mes": 11,
+    "area": "Administração",
+    "campo": "p",
+    "antes": 78374800,
+    "depois": 78268400
+  },
+  {
+    "detectado_em": "2026-12-18",
+    "ano": 2026,
+    "mes": 11,
+    "area": "Desporto e Lazer",
+    "campo": "e",
+    "antes": 37680640,
+    "depois": 37670640
+  },
+  {
+    "detectado_em": "2026-12-18",
+    "ano": 2026,
+    "mes": 11,
+    "area": "Urbanismo",
+    "campo": "e",
+    "antes": 20278606,
+    "depois": 20217935
   }
 ]
