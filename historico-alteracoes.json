@@ -1978,5 +1978,41 @@
     "campo": "e",
     "antes": 314478479,
     "depois": 314278386
+  },
+  {
+    "detectado_em": "2026-12-23",
+    "ano": 2025,
+    "mes": 10,
+    "area": "Assistência Social",
+    "campo": "e",
+    "antes": 96342956,
+    "depois": 95065428
+  },
+  {
+    "detectado_em": "2026-12-23",
+    "ano": 2025,
+    "mes": 12,
+    "area": "Educação",
+    "campo": "e",
+    "antes": 626737230,
+    "depois": 625853789
+  },
+  {
+    "detectado_em": "2026-12-23",
+    "ano": 2026,
+    "mes": 1,
+    "area": "Agricultura",
+    "campo": "e",
+    "antes": 93444601,
+    "depois": 92495059
+  },
+  {
+    "detectado_em": "2026-12-23",
+    "ano": 2026,
+    "mes": 5,
+    "area": "Urbanismo",
+    "campo": "e",
+    "antes": 101550057,
+    "depois": 101342642
   }
 ]
