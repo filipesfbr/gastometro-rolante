@@ -2014,5 +2014,185 @@
     "campo": "e",
     "antes": 101550057,
     "depois": 101342642
+  },
+  {
+    "detectado_em": "2026-12-28",
+    "ano": 2026,
+    "mes": 1,
+    "area": "Administração",
+    "campo": "e",
+    "antes": 208899124,
+    "depois": 208462605
+  },
+  {
+    "detectado_em": "2026-12-28",
+    "ano": 2026,
+    "mes": 1,
+    "area": "Cultura",
+    "campo": "e",
+    "antes": 5590560,
+    "depois": 5582527
+  },
+  {
+    "detectado_em": "2026-12-28",
+    "ano": 2026,
+    "mes": 1,
+    "area": "Educação",
+    "campo": "e",
+    "antes": 753530009,
+    "depois": 752682616
+  },
+  {
+    "detectado_em": "2026-12-28",
+    "ano": 2026,
+    "mes": 1,
+    "area": "Saúde",
+    "campo": "e",
+    "antes": 761209150,
+    "depois": 760247150
+  },
+  {
+    "detectado_em": "2026-12-28",
+    "ano": 2026,
+    "mes": 2,
+    "area": "Administração",
+    "campo": "e",
+    "antes": 101158078,
+    "depois": 101117903
+  },
+  {
+    "detectado_em": "2026-12-28",
+    "ano": 2026,
+    "mes": 3,
+    "area": "Administração",
+    "campo": "e",
+    "antes": 96440998,
+    "depois": 96341058
+  },
+  {
+    "detectado_em": "2026-12-28",
+    "ano": 2026,
+    "mes": 4,
+    "area": "Administração",
+    "campo": "e",
+    "antes": 160767905,
+    "depois": 160753552
+  },
+  {
+    "detectado_em": "2026-12-28",
+    "ano": 2026,
+    "mes": 5,
+    "area": "Administração",
+    "campo": "e",
+    "antes": 111468380,
+    "depois": 111454027
+  },
+  {
+    "detectado_em": "2026-12-28",
+    "ano": 2026,
+    "mes": 6,
+    "area": "Administração",
+    "campo": "e",
+    "antes": 101988246,
+    "depois": 101770439
+  },
+  {
+    "detectado_em": "2026-12-28",
+    "ano": 2026,
+    "mes": 6,
+    "area": "Educação",
+    "campo": "e",
+    "antes": 373271349,
+    "depois": 371794349
+  },
+  {
+    "detectado_em": "2026-12-28",
+    "ano": 2026,
+    "mes": 8,
+    "area": "Administração",
+    "campo": "e",
+    "antes": 89297658,
+    "depois": 88161352
+  },
+  {
+    "detectado_em": "2026-12-28",
+    "ano": 2026,
+    "mes": 8,
+    "area": "Desporto e Lazer",
+    "campo": "e",
+    "antes": 13593260,
+    "depois": 13568696
+  },
+  {
+    "detectado_em": "2026-12-28",
+    "ano": 2026,
+    "mes": 8,
+    "area": "Educação",
+    "campo": "e",
+    "antes": 367614809,
+    "depois": 367262009
+  },
+  {
+    "detectado_em": "2026-12-28",
+    "ano": 2026,
+    "mes": 8,
+    "area": "Saúde",
+    "campo": "e",
+    "antes": 166100752,
+    "depois": 165210846
+  },
+  {
+    "detectado_em": "2026-12-28",
+    "ano": 2026,
+    "mes": 10,
+    "area": "Administração",
+    "campo": "e",
+    "antes": 88555042,
+    "depois": 88294127
+  },
+  {
+    "detectado_em": "2026-12-28",
+    "ano": 2026,
+    "mes": 10,
+    "area": "Educação",
+    "campo": "e",
+    "antes": 336537025,
+    "depois": 336298525
+  },
+  {
+    "detectado_em": "2026-12-28",
+    "ano": 2026,
+    "mes": 10,
+    "area": "Urbanismo",
+    "campo": "e",
+    "antes": 420483681,
+    "depois": 420466103
+  },
+  {
+    "detectado_em": "2026-12-28",
+    "ano": 2026,
+    "mes": 11,
+    "area": "Desporto e Lazer",
+    "campo": "e",
+    "antes": 37670640,
+    "depois": 37660039
+  },
+  {
+    "detectado_em": "2026-12-28",
+    "ano": 2026,
+    "mes": 11,
+    "area": "Educação",
+    "campo": "e",
+    "antes": 314278386,
+    "depois": 314248958
+  },
+  {
+    "detectado_em": "2026-12-28",
+    "ano": 2026,
+    "mes": 11,
+    "area": "Urbanismo",
+    "campo": "e",
+    "antes": 20217935,
+    "depois": 20112724
   }
 ]
