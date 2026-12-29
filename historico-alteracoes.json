@@ -2194,5 +2194,95 @@
     "campo": "e",
     "antes": 20217935,
     "depois": 20112724
+  },
+  {
+    "detectado_em": "2026-12-29",
+    "ano": 2026,
+    "mes": 1,
+    "area": "Saúde",
+    "campo": "e",
+    "antes": 760247150,
+    "depois": 756942256
+  },
+  {
+    "detectado_em": "2026-12-29",
+    "ano": 2026,
+    "mes": 4,
+    "area": "Educação",
+    "campo": "e",
+    "antes": 392046733,
+    "depois": 389201283
+  },
+  {
+    "detectado_em": "2026-12-29",
+    "ano": 2026,
+    "mes": 6,
+    "area": "Saúde",
+    "campo": "e",
+    "antes": 526840401,
+    "depois": 504664006
+  },
+  {
+    "detectado_em": "2026-12-29",
+    "ano": 2026,
+    "mes": 8,
+    "area": "Educação",
+    "campo": "e",
+    "antes": 367262009,
+    "depois": 366749172
+  },
+  {
+    "detectado_em": "2026-12-29",
+    "ano": 2026,
+    "mes": 9,
+    "area": "Desporto e Lazer",
+    "campo": "e",
+    "antes": 34450693,
+    "depois": 34427030
+  },
+  {
+    "detectado_em": "2026-12-29",
+    "ano": 2026,
+    "mes": 9,
+    "area": "Saúde",
+    "campo": "e",
+    "antes": 255112261,
+    "depois": 253572632
+  },
+  {
+    "detectado_em": "2026-12-29",
+    "ano": 2026,
+    "mes": 10,
+    "area": "Assistência Social",
+    "campo": "e",
+    "antes": 23834823,
+    "depois": 23825774
+  },
+  {
+    "detectado_em": "2026-12-29",
+    "ano": 2026,
+    "mes": 10,
+    "area": "Educação",
+    "campo": "e",
+    "antes": 336298525,
+    "depois": 335666663
+  },
+  {
+    "detectado_em": "2026-12-29",
+    "ano": 2026,
+    "mes": 11,
+    "area": "Administração",
+    "campo": "e",
+    "antes": 80455358,
+    "depois": 80161440
+  },
+  {
+    "detectado_em": "2026-12-29",
+    "ano": 2026,
+    "mes": 11,
+    "area": "Desporto e Lazer",
+    "campo": "e",
+    "antes": 37660039,
+    "depois": 37521962
   }
 ]
