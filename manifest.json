@@ -1,5 +1,5 @@
 {
-  "coletado_em": "2026-12-31T14:31:08-03:00",
+  "coletado_em": "2027-01-01T14:44:12-03:00",
   "fonte": {
     "portal": "https://transparencia.abase.com.br/home/apvqyIT7vjY=",
     "api": "https://apitransparencia.abase.com.br/",
@@ -8,191 +8,10 @@
   "ultimo_empenho": "2026-12-30",
   "anos": [
     2025,
-    2026
+    2026,
+    2027
   ],
   "validacao": {
-    "2024": {
-      "1": {
-        "2": {
-          "soma": {
-            "e": 2513878491,
-            "l": 2513878491,
-            "p": 2513878491
-          },
-          "totalizador": {
-            "e": 2513878491,
-            "l": 2513878491,
-            "p": 2513878491
-          },
-          "ok": true
-        }
-      },
-      "2": {
-        "2": {
-          "soma": {
-            "e": 1012920684,
-            "l": 1012920684,
-            "p": 1012920684
-          },
-          "totalizador": {
-            "e": 1012920684,
-            "l": 1012920684,
-            "p": 1012920684
-          },
-          "ok": true
-        }
-      },
-      "3": {
-        "2": {
-          "soma": {
-            "e": 668961290,
-            "l": 668961290,
-            "p": 668961290
-          },
-          "totalizador": {
-            "e": 668961290,
-            "l": 668961290,
-            "p": 668961290
-          },
-          "ok": true
-        }
-      },
-      "4": {
-        "2": {
-          "soma": {
-            "e": 732526082,
-            "l": 732526082,
-            "p": 732526082
-          },
-          "totalizador": {
-            "e": 732526082,
-            "l": 732526082,
-            "p": 732526082
-          },
-          "ok": true
-        }
-      },
-      "5": {
-        "2": {
-          "soma": {
-            "e": 1195762894,
-            "l": 1195762894,
-            "p": 1195762894
-          },
-          "totalizador": {
-            "e": 1195762894,
-            "l": 1195762894,
-            "p": 1195762894
-          },
-          "ok": true
-        }
-      },
-      "6": {
-        "2": {
-          "soma": {
-            "e": 1589400382,
-            "l": 1589400382,
-            "p": 1589400382
-          },
-          "totalizador": {
-            "e": 1589400382,
-            "l": 1589400382,
-            "p": 1589400382
-          },
-          "ok": true
-        }
-      },
-      "7": {
-        "2": {
-          "soma": {
-            "e": 1622113049,
-            "l": 1622113049,
-            "p": 1622113049
-          },
-          "totalizador": {
-            "e": 1622113049,
-            "l": 1622113049,
-            "p": 1622113049
-          },
-          "ok": true
-        }
-      },
-      "8": {
-        "2": {
-          "soma": {
-            "e": 780603669,
-            "l": 780603669,
-            "p": 780603669
-          },
-          "totalizador": {
-            "e": 780603669,
-            "l": 780603669,
-            "p": 780603669
-          },
-          "ok": true
-        }
-      },
-      "9": {
-        "2": {
-          "soma": {
-            "e": 1580909279,
-            "l": 1580909279,
-            "p": 1580909279
-          },
-          "totalizador": {
-            "e": 1580909279,
-            "l": 1580909279,
-            "p": 1580909279
-          },
-          "ok": true
-        }
-      },
-      "10": {
-        "2": {
-          "soma": {
-            "e": 682267394,
-            "l": 682267394,
-            "p": 682267394
-          },
-          "totalizador": {
-            "e": 682267394,
-            "l": 682267394,
-            "p": 682267394
-          },
-          "ok": true
-        }
-      },
-      "11": {
-        "2": {
-          "soma": {
-            "e": 978867477,
-            "l": 978867477,
-            "p": 978867477
-          },
-          "totalizador": {
-            "e": 978867477,
-            "l": 978867477,
-            "p": 978867477
-          },
-          "ok": true
-        }
-      },
-      "12": {
-        "2": {
-          "soma": {
-            "e": 1153979902,
-            "l": 1153979902,
-            "p": 1153979902
-          },
-          "totalizador": {
-            "e": 1153979902,
-            "l": 1153979902,
-            "p": 1153979902
-          },
-          "ok": true
-        }
-      }
-    },
     "2025": {
       "1": {
         "2": {
@@ -1492,12 +1311,65 @@
           "ok": true
         }
       }
+    },
+    "2027": {
+      "1": {
+        "2": {
+          "soma": {
+            "e": 0,
+            "l": 0,
+            "p": 0
+          },
+          "totalizador": {
+            "e": 0,
+            "l": 0,
+            "p": 0
+          },
+          "ok": true
+        },
+        "4": {
+          "soma": {
+            "e": 0,
+            "l": 0,
+            "p": 0
+          },
+          "totalizador": {
+            "e": 0,
+            "l": 0,
+            "p": 0
+          },
+          "ok": true
+        },
+        "5": {
+          "soma": {
+            "e": 0,
+            "l": 0,
+            "p": 0
+          },
+          "totalizador": {
+            "e": 0,
+            "l": 0,
+            "p": 0
+          },
+          "ok": true
+        },
+        "7": {
+          "soma": {
+            "e": 0,
+            "l": 0,
+            "p": 0
+          },
+          "totalizador": {
+            "e": 0,
+            "l": 0,
+            "p": 0
+          },
+          "ok": true
+        }
+      }
     }
   },
   "arquivos": {
-    "despesas/2024-elemento.json": "sha256:1718c4ba21d6169b0afdcf890f03357bc3a1acc6bd6ec721f915f52bcbaa30f6",
-    "despesas/2024-elemento.csv": "sha256:409c20742048ed827db192eaf0da2e8cf794798459c8cbb0ab1719b19a9d8efd",
-    "totais/2024.json": "sha256:77c5978367039c1c0e20e781b094e9c429a45e1def3dd605bf1589679f3053a2",
     "despesas/2025-funcao.json": "sha256:6d3ab31786b6e2424e18ac7ac929e41a76d2b296331a0d31340daaea07be8431",
     "despesas/2025-funcao.csv": "sha256:750fcd659658be7ede091c293fb3666464d0fd1137414516b257c4e6f8a44b64",
     "despesas/2025-elemento.json": "sha256:8a40cb1697e8f13444f00e5c30f22f58bb551c3ad7c0f79a15c3d9df8d55b37a",
@@ -1516,7 +1388,16 @@
     "despesas/2026-vinculo.json": "sha256:57d677588582903b62d58841c2593c5071eb99f945a8ab4c13753f31918f1020",
     "despesas/2026-vinculo.csv": "sha256:f536975c115840c745d978734fbf4f0031e93fe01980f63cde71d30551f9e1a3",
     "totais/2026.json": "sha256:50add48019cffb093d1aa761e6e6c42d9be29864c4b6ba94498e2b23f190c6f6",
-    "codigos.json": "sha256:b15bf5991bb90948c7e213b0d8fe8e7018e6f3d699e52f66d1f0e2de82e41d9d",
+    "despesas/2027-funcao.json": "sha256:2ba33ca0557f1bb5b7ba88d67f9d0093c7185a36ec51fe2b7bd9372d3e001d6d",
+    "despesas/2027-funcao.csv": "sha256:81c0e65cd4425e9e77f7ef0f9c062636968be8ec8a2589f8cf577bd421ccaa69",
+    "despesas/2027-elemento.json": "sha256:2ba33ca0557f1bb5b7ba88d67f9d0093c7185a36ec51fe2b7bd9372d3e001d6d",
+    "despesas/2027-elemento.csv": "sha256:81c0e65cd4425e9e77f7ef0f9c062636968be8ec8a2589f8cf577bd421ccaa69",
+    "despesas/2027-orgao.json": "sha256:2ba33ca0557f1bb5b7ba88d67f9d0093c7185a36ec51fe2b7bd9372d3e001d6d",
+    "despesas/2027-orgao.csv": "sha256:81c0e65cd4425e9e77f7ef0f9c062636968be8ec8a2589f8cf577bd421ccaa69",
+    "despesas/2027-vinculo.json": "sha256:2ba33ca0557f1bb5b7ba88d67f9d0093c7185a36ec51fe2b7bd9372d3e001d6d",
+    "despesas/2027-vinculo.csv": "sha256:81c0e65cd4425e9e77f7ef0f9c062636968be8ec8a2589f8cf577bd421ccaa69",
+    "totais/2027.json": "sha256:feb0afa3f3054f2b1edea823b6252a2af2bed1ecf10fef7f34c0a645c42da837",
+    "codigos.json": "sha256:e5ca7053be0d4fdb3062cbd34475f12933042a22f06e477850d8e1caa2de1b49",
     "emprestimos/2020.json": "sha256:bd4d72c451c64b7a6aa7c778634a8bb6de7c2444482192455c50ab4b2ae46e0b",
     "emprestimos/2021.json": "sha256:1b06ae4a1efd1b48e68ddb2bf5514796a0166b41fbb7f178e38ff631b63962ac",
     "emprestimos/2022.json": "sha256:895abb81a041b410c88cbdc0d5665db7e43bbb0a39cd70f403fbdc56f2cc07e2",
@@ -1524,9 +1405,10 @@
     "emprestimos/2024.json": "sha256:2a4f891fd5265cf6a1c1f558d80fe60b24375eb73008af41b95302468ca32630",
     "emprestimos/2025.json": "sha256:e87380b4731458afd56c3cc00c01c9bc576b5d1cf37206ae87edd0aac94475d2",
     "emprestimos/2026.json": "sha256:8c6dc87e77a61855947549ac82e21015348fde778bf0360c705542b28169ed67",
+    "emprestimos/2027.json": "sha256:2ba33ca0557f1bb5b7ba88d67f9d0093c7185a36ec51fe2b7bd9372d3e001d6d",
     "emprestimos/receitas.json": "sha256:a497b5c237fc4f858062b32e13d2c5a7e582955501836a783cfb05cc80c28523",
     "populacao.json": "sha256:53ef5d5b7e24fbf228a861462f830b75f820a11a989cac4a858aef28a16bdd92",
     "historico-alteracoes.json": "sha256:008ece352254d60cd6472f0c4da3205b696def658742bae466f8215e45919451",
-    "site.json": "sha256:0939fbf5ed96aabaa367e77581e4f8f02a42c1dc1c9bee83b11e73c50c5dbe3a"
+    "site.json": "sha256:04724f077f14322c0586d87b049ec0e2767b65828952399b776fc316ade5107d"
   }
 }

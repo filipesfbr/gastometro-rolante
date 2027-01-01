@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "coletado_em": "2026-12-31T14:31:08-03:00",
+  "coletado_em": "2027-01-01T14:44:12-03:00",
   "ultimo_empenho": "2026-12-30",
   "fonte": {
     "portal": "https://transparencia.abase.com.br/home/apvqyIT7vjY=",
@@ -40,7 +40,7 @@
       "Organização Agrária": 21,
       "Previdência Social": 9,
       "Relações Exteriores": 7,
-      "Reserva de Contingência": 99,
+      "Reservas": 99,
       "Saneamento": 17,
       "Saúde": 10,
       "Segurança Pública": 6,
@@ -89,6 +89,7 @@
       "Outros Recursos Vinculados à Saúde": 659,
       "Recursos da Contribuição de Intervenção no Domínio Econômico - CIDE": 750,
       "Recursos da Contribuição para o Custeio do Serviço de Iluminação Pública - COSIP": 751,
+      "Recursos de Alienação de Ativos - Cessão de Direitos Creditórios": 762,
       "Recursos de Alienação de Bens/Ativos - Administração Direta": 755,
       "Recursos de Alienação de Bens/Ativos - Administração Indireta": 756,
       "Recursos de Depósitos de Terceiros": 862,
@@ -103,7 +104,9 @@
       "Recursos não vinculados da compensação de impostos": 502,
       "Recursos não Vinculados de Impostos": 500,
       "Recursos Próprios dos Consórcios": 880,
+      "Recursos Próprios dos Estados Vinculados ao Propag - LC nº 212/2025": 763,
       "Recursos Provenientes de Taxas, Contribuições e Preços Públicos": 753,
+      "Recursos sob Custódia do Comitê Gestor IBS": 863,
       "Recursos Vinculados a Fundos": 759,
       "Recursos Vinculados ao Fundo de Combate e Erradicação da Pobreza": 761,
       "Recursos Vinculados ao RPPS - Fundo em Capitalização (Plano Previdenciário)": 800,
@@ -172,8 +175,8 @@
     ]
   },
   "validacao": {
-    "meses_ok": 36,
-    "meses_total": 36
+    "meses_ok": 25,
+    "meses_total": 25
   },
   "historico": [
     {
@@ -3229,6 +3232,37 @@
           "e": 160412754,
           "l": 160412754,
           "p": 160412754
+        }
+      },
+      "2027": {
+        "juros": {
+          "e": 0,
+          "l": 0,
+          "p": 0
+        },
+        "amortizacao": {
+          "e": 0,
+          "l": 0,
+          "p": 0
+        },
+        "juros_por_mes": [
+          0,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "outras": {
+          "e": 0,
+          "l": 0,
+          "p": 0
         }
       }
     },
@@ -9450,8 +9484,8 @@
     },
     "2026": {
       "ano": 2026,
-      "ate": "2026-12-30",
-      "mes_parcial": 12,
+      "ate": "2026-12-31",
+      "mes_parcial": null,
       "total": {
         "e": 13635758000,
         "l": 13534900130,
@@ -15702,7 +15736,7 @@
         ]
       },
       "anterior": {
-        "ate": "2025-12-30",
+        "ate": "2025-12-31",
         "total": {
           "e": 13830712049,
           "l": 13702645618,
@@ -15934,7 +15968,7 @@
         }
       },
       "folha_2_anos_antes": {
-        "ate": "2024-12-30",
+        "ate": "2024-12-31",
         "periodo": {
           "e": 4770571901,
           "l": 4770571901,
@@ -16005,6 +16039,152 @@
             "e": 688267048,
             "l": 688267048,
             "p": 688267048
+          }
+        ]
+      }
+    },
+    "2027": {
+      "ano": 2027,
+      "ate": "2027-01-01",
+      "mes_parcial": 1,
+      "total": {
+        "e": 0,
+        "l": 0,
+        "p": 0
+      },
+      "por_mes": [
+        {
+          "e": 0,
+          "l": 0,
+          "p": 0
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "funcao": {},
+      "elemento": {},
+      "orgao": {},
+      "vinculo": {},
+      "folha": {
+        "e": 0,
+        "l": 0,
+        "p": 0,
+        "por_mes": [
+          {
+            "e": 0,
+            "l": 0,
+            "p": 0
+          },
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "elementos": []
+      },
+      "anterior": {
+        "ate": "2026-01-01",
+        "total": {
+          "e": 0,
+          "l": 0,
+          "p": 0
+        },
+        "funcao": {},
+        "elemento": {},
+        "folha": {
+          "e": 0,
+          "l": 0,
+          "p": 0
+        }
+      },
+      "folha_2_anos_antes": {
+        "ate": "2025-01-01",
+        "periodo": {
+          "e": 0,
+          "l": 0,
+          "p": 0
+        },
+        "ano": {
+          "e": 6005256275,
+          "l": 6005256275,
+          "p": 6005256275
+        },
+        "por_mes": [
+          {
+            "e": 487852700,
+            "l": 487852700,
+            "p": 487852700
+          },
+          {
+            "e": 319459276,
+            "l": 319459276,
+            "p": 319459276
+          },
+          {
+            "e": 384441414,
+            "l": 384441414,
+            "p": 384441414
+          },
+          {
+            "e": 410019875,
+            "l": 410019875,
+            "p": 410019875
+          },
+          {
+            "e": 460356384,
+            "l": 460356384,
+            "p": 460356384
+          },
+          {
+            "e": 784047705,
+            "l": 784047705,
+            "p": 784047705
+          },
+          {
+            "e": 420952254,
+            "l": 420952254,
+            "p": 420952254
+          },
+          {
+            "e": 437388898,
+            "l": 437388898,
+            "p": 437388898
+          },
+          {
+            "e": 445215024,
+            "l": 445215024,
+            "p": 445215024
+          },
+          {
+            "e": 584979000,
+            "l": 584979000,
+            "p": 584979000
+          },
+          {
+            "e": 436441541,
+            "l": 436441541,
+            "p": 436441541
+          },
+          {
+            "e": 834102204,
+            "l": 834102204,
+            "p": 834102204
           }
         ]
       }
